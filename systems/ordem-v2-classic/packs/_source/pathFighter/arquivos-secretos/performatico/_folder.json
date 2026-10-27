@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "lnjymbSZ4wBeVOBS",
+  "name": "Performático",
+  "color": null,
+  "sorting": "a",
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_id": "ErGJA8q2JK4AaU0N",
+  "sort": 400000,
+  "_key": "!folders!ErGJA8q2JK4AaU0N"
+}

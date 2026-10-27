@@ -50,7 +50,7 @@ A macro `module/macros/ritual-caster.mjs` dispara `aa.workflow` depois de resolv
 
 As regras de Ordem Paranormal RPG v1.3 estão extraídas em `regras/`. Consulte essa pasta antes de afirmar, implementar ou alterar qualquer regra; não responda de memória.
 
-- Comece por `regras/INDICE.md` e `regras/LEIA-ME.md`. Capítulos: `01-introducao` a `10-apendice` (livro básico, um arquivo por regra, com a página do PDF) e `11-sobrevivendo-ao-horror/` (suplemento: origens, habilidades, poderes, equipamentos, itens amaldiçoados, rituais; índice próprio em `11-sobrevivendo-ao-horror/INDICE.md`).
+- Comece por `regras/INDICE.md` e `regras/LEIA-ME.md`. Capítulos: `01-introducao` a `10-apendice` (livro básico, um arquivo por regra, com a página do PDF) e `11-sobrevivendo-ao-horror/` (suplemento: origens, habilidades, poderes, equipamentos, itens amaldiçoados, rituais; índice próprio em `11-sobrevivendo-ao-horror/INDICE.md`) e `12-arquivos-secretos/` (as 4 trilhas do Arquivos Secretos; os PDFs de todos os livros estão em `D:\[LIVROS]\[RPG]\[ORDEM-PARANORMAL]`).
 - A ficha mais recente é `regras/02-criacao-de-personagem/FICHA-DE-AGENTE-ATUALIZADA.md` (Sobrevivendo ao Horror v1.3).
 - Os arquivos de contexto linkam seus subitens; ao aplicar uma regra isolada, leia também o contexto indicado. Tabelas ficam em blocos de código; o símbolo do dado aparece como `d20` (`+d20` = um dado adicional).
 - A extração é automática e não foi revisada à mão: em dúvida sobre tabela, coluna ou texto sobre ilustração, confira no PDF (`_referencia-por-pagina/`, `VERIFICACAO.md`, `MANIFESTO.json`).

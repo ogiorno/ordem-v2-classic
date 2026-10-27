@@ -69,9 +69,9 @@ describe("leitura do requisito (GR-32)", () => {
 		// a primeira falha manda, mesmo com uma exigência que não dá para avaliar
 		assert.equal(checkPrerequisite("Treinado na perícia, NEX 90%", facts(), ctx).ok, false);
 	});
-	it("os 136 requisitos reais: todos leem sem erro e a grande maioria é avaliada", () => {
+	it("os 152 requisitos reais: todos leem sem erro e a grande maioria é avaliada", () => {
 		const com = powerDocs.filter(({ d }) => d.system.preRequisite);
-		assert.equal(com.length, 136);
+		assert.equal(com.length, 152);
 		let semUnknown = 0;
 		for (const { d } of com) {
 			const clauses = parsePrerequisite(d.system.preRequisite, ctx);

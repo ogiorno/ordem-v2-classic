@@ -1,0 +1,35 @@
+{
+  "folder": "DU7X8tUK2X9bNok6",
+  "name": "NEX 99% - Selo Supremo",
+  "type": "ability",
+  "_id": "xapREQNEjErX2prb",
+  "img": "systems/ordemparanormal/media/icons/paths/criptologista-do-oculto.webp",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Criptologista do Oculto",
+    "description": "<p>Selos feitos por você dispensam testes de Ocultismo para serem usados. Além disso, os rituais dos seus Selos sofrem as seguintes alterações:</p><p>• Se o ritual pede testes de resistência, a DT aumenta em +5;</p><p>• Se o ritual causa dano, a rolagem de dano aumenta em +3 dados extras do mesmo tipo;</p><p>• Se o ritual for usado em forma avançada (discente ou verdadeira), o usuário do Selo não precisa pagar o custo adicional em pontos de esforço da forma avançada.</p>",
+    "chatDescription": "",
+    "activation": "passive",
+    "cost": 0,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!xapREQNEjErX2prb"
+}

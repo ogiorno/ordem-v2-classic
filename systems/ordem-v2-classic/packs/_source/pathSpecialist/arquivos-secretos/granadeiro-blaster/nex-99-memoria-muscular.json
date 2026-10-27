@@ -1,0 +1,35 @@
+{
+  "folder": "fdrK8YX22CMnT2Jp",
+  "name": "NEX 99% - Memória Muscular",
+  "type": "ability",
+  "_id": "o3EEbm4ZRcn8NuQj",
+  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Granadeiro Blaster",
+    "description": "<p>Suas criações agem quase como uma extensão do seu corpo ou de quem as use. Você e qualquer aliado adjacente podem sacar qualquer explosivo autoral em seu inventário como uma ação livre, e você pode gastar 4 PE para usar um explosivo autoral como uma ação de movimento (mesmo em um lança-granadas). Além disso, seus explosivos autorais causam o dobro dos dados de dano.</p>",
+    "chatDescription": "",
+    "activation": "passive",
+    "cost": 0,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!o3EEbm4ZRcn8NuQj"
+}

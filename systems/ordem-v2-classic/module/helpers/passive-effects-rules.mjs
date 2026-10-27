@@ -165,22 +165,25 @@ const BY_REASON = {
 		"intuicao paranormal", "envolto em misterio", "esconderijo desesperado", "instinto de fuga", "engolir o choro",
 		"fuga obstinada", "poder da amizade",
 		"forcas para enfrentar", "tecnicas de contencao", "quem nao arrisca nao petisca", "turno invertido", "sussurros e vultos",
+		"identificacao macabra", "mosh pit", "ritmo contagiante",
 	],
 	rituais: [
 		"criar selo", "escolhido pelo outro lado", "fluxo de poder", "ritual potente", "tatuagem ritualistica", "dominio esoterico",
 		"mesclar elemento troca anular ritual", "canalizar o medo", "medo tangivel", "conhecendo o medo", "presenca do medo",
 		"lamina do medo", "saber ampliado", "grimorio ritualistico", "rituais eficientes", "lamina maldita", "conjuracao marcial",
 		"poder do flagelo", "macula ritualistica",
+		"metodo intuitivo", "caligrafia eficiente", "decifrar a distancia", "selo supremo",
 	],
 	rd: ["eu ja sabia", "inabalavel", "sofrimento de sangue", "o que restou"],
 	item: [
-		"armamento pesado", "protecao pesada", "tanque de guerra", "ferramentas favoritas", "mochila de utilidades",
+		"meus bebes", "armamento pesado", "protecao pesada", "tanque de guerra", "ferramentas favoritas", "mochila de utilidades",
 		"o crime compensa", "patrocinador da ordem", "ferramentas paranormais",
 	],
-	dano: ["artista marcial", "tecnica secreta", "tecnica sublime", "maquina de matar", "atirar para matar", "perito em explosivos", "tecnica medicinal"],
+	dano: ["fogo amigo", "artista marcial", "tecnica secreta", "tecnica sublime", "maquina de matar", "atirar para matar", "perito em explosivos", "tecnica medicinal"],
 	acao: [
 		"saque rapido", "incansavel", "sempre alerta", "ciente das cicatrizes", "olhar sinistro", "racionalidade inflexivel",
 		"apego angustiado", "pensamento agil", "poder nao desejado", "existe uma explicacao", "registrar o paranormal",
+		"memoria muscular", "maldicao suprema",
 	],
 	narrativa: [
 		"ingrediente secreto", "fome do outro lado", "o inteligentao", "acolher o terror", "leitura fria", "parceiro",

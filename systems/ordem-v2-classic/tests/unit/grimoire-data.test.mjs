@@ -72,10 +72,10 @@ describe("rituais (98)", () => {
 });
 
 describe("poderes", () => {
-	it("330 poderes: 98 de classe, 110 de trilha, 36 gerais, 57 de origem e 29 paranormais", () => {
-		assert.equal(powers.length, 330);
+	it("346 poderes: 98 de classe, 126 de trilha, 36 gerais, 57 de origem e 29 paranormais", () => {
+		assert.equal(powers.length, 346);
 		const by = (t) => powers.filter((p) => p.abilityType === t).length;
-		assert.deepEqual([by("class"), by("path"), by("general"), by("origin"), by("paranormal"), by("other")], [98, 110, 36, 57, 29, 0]);
+		assert.deepEqual([by("class"), by("path"), by("general"), by("origin"), by("paranormal"), by("other")], [98, 126, 36, 57, 29, 0]);
 	});
 	it("poder de trilha tem trilha e classe; paranormal tem elemento", () => {
 		for (const p of powers.filter((x) => x.abilityType === "path")) {

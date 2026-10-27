@@ -8,6 +8,7 @@
 // Roda como Mestre sem jogador dono conectado (é a regra que faz a tela aparecer para o Mestre). Spec: docs/arquivo/spec-tela-de-nivel.md.
 
 import { normalizeName } from "../helpers/level-progression-rules.mjs";
+import { displayAbilityName } from "../helpers/path-rules.mjs";
 import { calculateStatusMaxima } from "../helpers/actor-calculations.mjs";
 
 const SYSTEM = "ordem-v2-classic";
@@ -47,7 +48,7 @@ async function makeActor(className, pathId) {
 	const classDoc = (await game.packs.get(`${SYSTEM}.classes`).getDocuments()).find((c) => normalizeName(c.name) === className);
 	const pathDoc = await game.packs.get(`${SYSTEM}.paths`).getDocument(pathId);
 	const actor = await Actor.create({ name: `ZZ nível ${className} / ${pathDoc.name}`, type: "agent", ownership: { default: 0 } });
-	await actor.createEmbeddedDocuments("Item", [classDoc.toObject(), pathDoc.toObject()]);
+	await actor.createEmbeddedDocuments("Item", [classDoc.toObject(), pathDoc.toObject()], { opNoCard: true });
 	await pause(900);
 	return actor;
 }
@@ -127,7 +128,7 @@ async function checkStep(actor, className, level, { survivor, possessed }) {
 	const listed = [...el.querySelectorAll(".op-lu-ability b")].map((b) => b.textContent.trim()).sort();
 	const gained = actor.items
 		.filter((i) => i.type === "ability" && !namesBefore.has(i.name) && i.getFlag(SYSTEM, "granted")?.level === level)
-		.map((i) => i.name)
+		.map((i) => displayAbilityName(i.name))
 		.sort();
 	if (JSON.stringify(listed) !== JSON.stringify(gained)) problems.push(`habilidades: tela [${listed}] ≠ ficha [${gained}]`);
 	for (const li of el.querySelectorAll(".op-lu-ability")) {

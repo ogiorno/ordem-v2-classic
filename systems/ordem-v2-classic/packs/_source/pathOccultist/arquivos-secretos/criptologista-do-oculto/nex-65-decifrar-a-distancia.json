@@ -1,0 +1,35 @@
+{
+  "folder": "DU7X8tUK2X9bNok6",
+  "name": "NEX 65% - Decifrar à Distância",
+  "type": "ability",
+  "_id": "iNtMfSmwAw9eTlkz",
+  "img": "systems/ordemparanormal/media/icons/paths/criptologista-do-oculto.webp",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Criptologista do Oculto",
+    "description": "<p>Quando usa um Selo Paranormal, você não precisa estar empunhando-o nem precisa lê-lo em voz alta. Basta poder lê-lo, mesmo que apenas mentalmente, mas o Selo precisa estar, no máximo, em alcance curto de você. Além disso, você recebe +5 em testes para extrair alguma informação das “linguagens” do Outro Lado como Sigilos ou Sinais.</p>",
+    "chatDescription": "",
+    "activation": "passive",
+    "cost": 0,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!iNtMfSmwAw9eTlkz"
+}

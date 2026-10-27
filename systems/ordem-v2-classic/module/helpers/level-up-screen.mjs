@@ -3,7 +3,9 @@
  * habilidades de classe e de trilha, e as escolhas que ele ainda precisa fazer). Regras em level-up-rules.mjs.
  */
 import { featuresBetween, isLevelUp, costUnit, isPossessedPath, possessionGain, resourceGains, shouldShowLevelUp, visibleGains } from "./level-up-rules.mjs";
-import { newAbilitiesBetween } from "./level-progression.mjs";
+import { chooseVariant, newAbilitiesBetween } from "./level-progression.mjs";
+import { actorNeedsPath, openPathChooser, showPathReceived } from "./path-screens.mjs";
+import { displayAbilityName, taglineOf } from "./path-rules.mjs";
 import { canAnimate, playLevelUpAnimation } from "./level-up-motion.mjs";
 import { chooseGradeRaises, resolvePending, trainingView } from "./skill-training.mjs";
 
@@ -29,13 +31,25 @@ function featureLine(level, feature, unit) {
 }
 
 function abilityLine(ability) {
+	const shown = ability.displayName ?? displayAbilityName(ability.name);
 	const title = ability.uuid
-		? `<a class="content-link" data-uuid="${esc(ability.uuid)}">${esc(ability.name)}</a>`
-		: esc(ability.name);
+		? `<a class="content-link" data-uuid="${esc(ability.uuid)}">${esc(shown)}</a>`
+		: esc(shown);
+	const more = ability.full
+		? ` <button type="button" class="op-lu-more" data-short="${esc(ability.summary)}" data-full="${esc(ability.full)}">${esc(t("op.path.more"))}</button>`
+		: "";
+	const swap = ability.variant && ability.pathId
+		? `<button type="button" class="op-path-swap" data-path-id="${esc(ability.pathId)}" data-group="${esc(ability.variant.group)}" data-name="${esc(ability.variant.name)}"><i class="fa-solid fa-right-left"></i> ${esc(t("op.path.swapFor", { name: displayAbilityName(ability.variant.name) }))}</button>`
+		: "";
 	return `<li class="op-lu-ability">
 		<img src="${esc(ability.img)}" alt="">
-		<div><b>${title}</b><p>${esc(ability.summary)}</p></div>
+		<div><b>${title}</b><p><span class="op-lu-text">${esc(ability.summary)}</span>${more}</p>${swap}</div>
 	</li>`;
+}
+
+/** Uma linha por trilha com a descrição curta, acima da lista de habilidades novas. */
+function pathLine({ name, tagline }) {
+	return `<p class="op-path-line"><b>${esc(name)}</b>${tagline ? ` — ${esc(tagline)}` : ""}</p>`;
 }
 
 /** Botão "Escolher ritual" / "Ver poderes" (GR-07): fecha a tela e abre o Grimório no personagem, já em "Para mim". */
@@ -70,8 +84,46 @@ function addTrainingButton(el, actor) {
 	el.querySelector("footer")?.prepend(button);
 }
 
+/** Botão "Escolher trilha": o personagem já passou do nível 1 e ainda não tem trilha (spec-trilhas, R2.1). */
+function addPathButton(el, actor) {
+	const button = document.createElement("button");
+	button.type = "button";
+	button.className = "op-lu-grimoire op-lu-path";
+	button.innerHTML = `<i class="fa-solid fa-signs-post"></i> ${esc(t("op.path.chooseButton"))}`;
+	button.addEventListener("click", () => {
+		closeLevelUp();
+		openPathChooser(actor);
+	});
+	el.querySelector("footer")?.prepend(button);
+}
+
+/** "ver mais" do texto da habilidade e "trocar pela variante" (Conduíte, Lâmina Paranormal). */
+function bindPathControls(el, actor) {
+	el.querySelectorAll(".op-lu-more").forEach((button) =>
+		button.addEventListener("click", (event) => {
+			event.stopPropagation();
+			const text = button.parentElement.querySelector(".op-lu-text");
+			const expanded = button.dataset.open === "1";
+			text.textContent = expanded ? button.dataset.short : button.dataset.full;
+			button.dataset.open = expanded ? "0" : "1";
+			button.textContent = t(expanded ? "op.path.more" : "op.path.less");
+		}),
+	);
+	el.querySelectorAll(".op-path-swap").forEach((button) =>
+		button.addEventListener("click", async (event) => {
+			event.stopPropagation();
+			button.disabled = true;
+			const pathItem = actor.items.get(button.dataset.pathId);
+			if (!pathItem) return;
+			await chooseVariant(actor, pathItem, button.dataset.group, button.dataset.name);
+			closeLevelUp();
+			await showPathReceived(actor, pathItem);
+		}),
+	);
+}
+
 /** Monta o HTML da tela (separado para poder ser testado). */
-export function buildLevelUpHTML({ name, img, from, to, gains, perRound, ppLimit, features, abilities, className, unit = "PE" }) {
+export function buildLevelUpHTML({ name, img, from, to, gains, perRound, ppLimit, features, abilities, className, unit = "PE", paths = [], pathPending = false }) {
 	const multi = to - from > 1;
 	const stats = gains.map(resourceCard).join("");
 	const perRoundHtml = perRound
@@ -82,6 +134,8 @@ export function buildLevelUpHTML({ name, img, from, to, gains, perRound, ppLimit
 		: "";
 	const featureHtml = features.flatMap(({ level, features: list }) => list.map((f) => featureLine(level, f, unit))).join("");
 	const abilityHtml = abilities.map(abilityLine).join("");
+	const pathLines = abilities.length ? paths.map(pathLine).join("") : "";
+	const pendingHtml = pathPending ? `<section><h3>${esc(t("op.path.chooseTitle"))}</h3><p class="op-path-line">${esc(t("op.path.pendingHint"))}</p></section>` : "";
 	return `<div class="op-levelup-card" role="dialog" aria-modal="true" aria-label="${esc(t("op.levelUp.title"))}">
 		<div class="op-lu-rays"></div>
 		<div class="op-lu-flash"></div>
@@ -93,9 +147,10 @@ export function buildLevelUpHTML({ name, img, from, to, gains, perRound, ppLimit
 		</header>
 		<div class="op-lu-body">
 			${stats ? `<section><h3>${esc(t("op.levelUp.gains"))}</h3><div class="op-lu-stats">${stats}</div>${perRoundHtml}${ppHtml}</section>` : perRoundHtml}
-			${abilityHtml ? `<section><h3>${esc(t("op.levelUp.abilities"))}</h3><ul class="op-lu-list">${abilityHtml}</ul></section>` : ""}
+			${pendingHtml}
+			${abilityHtml ? `<section><h3>${esc(t("op.levelUp.abilities"))}</h3>${pathLines}<ul class="op-lu-list">${abilityHtml}</ul></section>` : ""}
 			${featureHtml ? `<section><h3>${esc(t("op.levelUp.features"))}</h3><ul class="op-lu-features">${featureHtml}</ul></section>` : ""}
-			${!stats && !abilityHtml && !featureHtml ? `<p class="op-lu-empty">${esc(t("op.levelUp.nothing"))}</p>` : ""}
+			${!stats && !abilityHtml && !featureHtml && !pendingHtml ? `<p class="op-lu-empty">${esc(t("op.levelUp.nothing"))}</p>` : ""}
 		</div>
 		<footer><button type="button" class="op-lu-close"><i class="fa-solid fa-check"></i> ${esc(t("op.levelUp.continue"))}</button></footer>
 	</div>`;
@@ -134,13 +189,17 @@ export async function showLevelUpScreen(actor, { from, to, before, withoutSanity
 		: null;
 	const abilities = await newAbilitiesBetween(actor, from, to);
 	const features = actor.system._isSurvivor ? [] : featuresBetween(className, from, to, { possessed });
+	const paths = actor.itemTypes.path.map((p) => ({ name: p.name, tagline: taglineOf(p.system?.description) }));
+	const pathPending = actorNeedsPath(actor);
 
 	const el = document.createElement("div");
 	el.className = "op-levelup-overlay";
-	el.innerHTML = buildLevelUpHTML({ name: actor.name, img: actor.img, from, to, gains, perRound, ppLimit, features, abilities, className, unit: costUnit(withoutSanity) });
+	el.innerHTML = buildLevelUpHTML({ name: actor.name, img: actor.img, from, to, gains, perRound, ppLimit, features, abilities, className, unit: costUnit(withoutSanity), paths, pathPending });
 	try {
 		addGrimoireButton(el, actor);
 		addTrainingButton(el, actor);
+		if (pathPending) addPathButton(el, actor);
+		bindPathControls(el, actor);
 	} catch (error) {
 		console.warn("Grimório: botão da tela de nível indisponível", error);
 	}

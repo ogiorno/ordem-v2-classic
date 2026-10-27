@@ -1,0 +1,35 @@
+{
+  "folder": "fdrK8YX22CMnT2Jp",
+  "name": "NEX 65% - Fogo Amigo",
+  "type": "ability",
+  "_id": "8oroJttuJKvKt8tW",
+  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Granadeiro Blaster",
+    "description": "<p>É bom que quem te acompanhe tenha assinado um termo de condições à respeito de seus comportamentos explosivos. Você recebe o poder Perito em Explosivos (OPRPG, p. 30). Se já o tiver, ou o adquirir novamente (é permitido uma única vez), você aumenta em +2 o valor adicionado para resistir aos seus explosivos e a quantidade de alvos que pode excluir dos seus efeitos. Além disso, a medida da área afetada pelos seus explosivos aumenta em +6m. Por exemplo, uma granada passa a afetar um raio de 12m enquanto uma mina antipessoal passa a afetar um cone de 12m.</p>",
+    "chatDescription": "",
+    "activation": "passive",
+    "cost": 0,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!8oroJttuJKvKt8tW"
+}

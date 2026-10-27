@@ -1,0 +1,35 @@
+{
+  "folder": "G4dQ5NqmWha5aTPD",
+  "name": "NEX 10% - Identificação Macabra",
+  "type": "ability",
+  "_id": "Zznv0ugd4utvFE43",
+  "img": "systems/ordemparanormal/media/icons/paths/maledictologo.webp",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Maledictólogo",
+    "description": "<p>Compreender o paranormal fica cada vez mais prático com o tempo. Quando faz um teste para identificar item amaldiçoado ou identificar ritual, você pode gastar 1 PE para receber +1d10 neste teste. Além disso, sofre apenas @DisplayDice[qtd:1|sign:minus|dc:d20] para identificar itens amaldiçoados como uma ação completa.</p>",
+    "chatDescription": "",
+    "activation": "passive",
+    "cost": 0,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!Zznv0ugd4utvFE43"
+}

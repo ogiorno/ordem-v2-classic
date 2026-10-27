@@ -39,6 +39,7 @@ import { describeD20Pool } from "./helpers/dice-labels.mjs";
 import { registerLevelProgressionHooks } from "./helpers/level-progression.mjs";
 import { registerCombatChatNotice } from "./helpers/chat-notice.mjs";
 import { registerLevelUpScreen } from "./helpers/level-up-screen.mjs";
+import { registerPathScreens } from "./helpers/path-screens.mjs";
 import { registerPlayerOnboarding } from "./helpers/player-onboarding.mjs";
 import { registerRitualFlowSettings } from "./helpers/ritual-flow-settings.mjs";
 import { registerDefensePrivacy } from "./helpers/defense-privacy.mjs";
@@ -142,6 +143,7 @@ Hooks.once("init", function () {
 	registerEnrichers();
 	registerLevelProgressionHooks();
 	registerLevelUpScreen();
+	registerPathScreens();
 	registerCombatChatNotice();
 	registerPlayerOnboarding();
 	registerRitualFlowSettings();

@@ -1,0 +1,35 @@
+{
+  "folder": "fdrK8YX22CMnT2Jp",
+  "name": "NEX 40% - O Calor do Momento",
+  "type": "ability",
+  "_id": "HnMyWYR14z8MjI3j",
+  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "system": {
+    "id": 0,
+    "abilityType": "path",
+    "preRequisite": "Trilha: Granadeiro Blaster",
+    "description": "<p>Não se pode estar preparado para tudo. Quando a hora “H” chegar, o improviso virá à calhar. Uma vez por cena, você pode gastar uma ação padrão e 2 PE, mais 2 PE por categoria do explosivo escolhido, para criar um explosivo autoral. Se não usá-lo, ele vai explodir no fim da cena de um jeito ou de outro. Além disso, você consegue usar granadas 40mm como se fossem granadas arremessáveis.</p>",
+    "chatDescription": "",
+    "activation": "default",
+    "cost": 2,
+    "costType": "PE"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.365",
+    "systemId": "ordem-v2-classic",
+    "systemVersion": "7.3.3",
+    "createdTime": 1793000000000,
+    "modifiedTime": 1793000000000,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!HnMyWYR14z8MjI3j"
+}
