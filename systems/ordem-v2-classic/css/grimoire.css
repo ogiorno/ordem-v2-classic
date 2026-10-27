@@ -141,8 +141,26 @@
 .op-gr-menu { position: absolute; bottom: calc(100% + 4px); left: 0; z-index: 3; min-width: 100%; padding: 4px; background: var(--gr-panel-2); border: 1px solid var(--gr-edge); border-radius: 8px; }
 .op-gr-menu[hidden] { display: none; }
 .op-gr-menu .op-gr-btn { width: 100%; white-space: nowrap; }
-.op-gr-card { display: flex; gap: 10px; align-items: flex-start; }
-.op-gr-card img { border-radius: 6px; flex: none; }
+/* cartão enviado ao chat: fica fora de .op-grimoire, então as cores têm valor próprio */
+.op-gr-card { --gr-card-edge: #b3262d; --gr-card-line: #8884; display: block; }
+.op-gr-card.is-blood { --gr-card-edge: #c0262d; } .op-gr-card.is-death { --gr-card-edge: #8a7fa0; } .op-gr-card.is-energy { --gr-card-edge: #8a4fd0; } .op-gr-card.is-knowledge { --gr-card-edge: #d4a017; } .op-gr-card.is-fear { --gr-card-edge: #d0d0d0; }
+.op-gr-card-head { display: flex; gap: 10px; align-items: flex-start; padding-bottom: 6px; border-bottom: 2px solid var(--gr-card-edge); }
+.op-gr-card-head img { border-radius: 6px; flex: none; }
+.op-gr-card-open { font-size: 0.85em; }
+.op-gr-card-block { margin-top: 8px; padding-top: 4px; border-top: 1px solid var(--gr-card-line); }
+.op-gr-card-block:first-of-type { border-top: 0; }
+.op-gr-card-block h4 { display: flex; justify-content: space-between; gap: 8px; margin: 0 0 3px; padding: 0; border: 0; font-size: 0.78em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gr-card-edge); }
+.op-gr-card-block summary { cursor: pointer; list-style: none; }
+.op-gr-card-block summary::-webkit-details-marker { display: none; }
+.op-gr-card-block summary h4::before { content: "▸"; margin-right: 4px; }
+.op-gr-card-block details[open] > summary h4::before { content: "▾"; }
+.op-gr-card-block summary h4 { justify-content: flex-start; }
+.op-gr-card-block summary h4 .op-gr-card-cost { margin-left: auto; }
+.op-gr-card-cost { font-weight: 700; letter-spacing: 0; text-transform: none; }
+.op-gr-card-facts { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; }
+.op-gr-card-facts li { margin: 0; padding: 0; }
+.op-gr-card-note { margin: 2px 0 0; font-style: italic; opacity: 0.8; }
+.op-gr-card-related { display: flex; flex-wrap: wrap; gap: 4px 10px; }
 .op-gr-card p { margin: 4px 0 0; }
 .op-gr-card-sub { opacity: 0.75; font-size: 0.85em; }
 
@@ -203,3 +221,14 @@
 .op-gr-budget { margin-top: 8px; padding: 6px 10px; border: 1px dashed rgba(0,0,0,.3); border-radius: 4px; }
 .op-gr-budget.is-over { border-color: #a32020; }
 .op-gr-budget h4 { margin: 0 0 4px; }
+
+/* ---- links cruzados no texto, destaque e Voltar (spec chat-e-links, Fase 2) ---- */
+.op-gr-link.is-inline { display: inline; padding: 0; border: 0; border-bottom: 1px dotted currentColor; background: transparent; font-weight: inherit; color: var(--gr-ink, #d4545b); }
+.op-gr-link.is-inline:hover, .op-gr-link.is-inline:focus-visible { background: #b3262d33; border-bottom-style: solid; }
+.op-gr-card .op-gr-link.is-inline { color: var(--gr-card-edge, #b3262d); }
+.op-grimoire.is-parchment .op-gr-read-body .op-gr-link.is-inline { color: #7a1b20; }
+.op-gr-hist { align-self: flex-start; margin: 8px 12px 0; padding: 2px 8px; background: none; border: 1px solid var(--gr-line); border-radius: 6px; color: var(--gr-ink); cursor: pointer; font-size: 0.9rem; }
+.op-gr-hist:hover { border-color: var(--gr-edge); }
+.op-gr-flash { animation: op-gr-flash 1.5s ease-out; }
+@keyframes op-gr-flash { 0%, 40% { background: #d4a01755; box-shadow: 0 0 0 4px #d4a01755; } 100% { background: transparent; box-shadow: 0 0 0 4px transparent; } }
+@media (prefers-reduced-motion: reduce) { .op-gr-flash { animation: none; background: #d4a01733; } }

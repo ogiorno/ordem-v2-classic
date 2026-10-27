@@ -7,7 +7,7 @@ import { findRitualEntry } from "../macros/ritual-card-view.mjs";
 import { ABILITY_TYPE_LABELS, CURSE_APPLIES_LABELS, CURSE_MODE_LABELS, ELEMENTS, ELEMENT_LABELS, SOURCE_LABELS, visibleEntries } from "../helpers/grimoire-index.mjs";
 import { CURSES, curseCostLabels } from "../helpers/curse-rules.mjs";
 import { applyCurseDocument } from "../helpers/curses.mjs";
-import { ritualFactCells, ritualForms, shortConditionRule } from "../helpers/grimoire-reading.mjs";
+import { conditionBlocks, ritualFactCells, ritualForms, shortConditionRule } from "../helpers/grimoire-reading.mjs";
 import { CONDITION_CATEGORIES, activeConditionNames } from "../helpers/grimoire-conditions.mjs";
 import { DEFAULT_SIZE, LAYOUT_BREAKPOINT, MIN_SIZE, keyAction, layoutFor, pickFocusActor } from "../helpers/grimoire-layout.mjs";
 import { themeFor } from "../helpers/grimoire-colors.mjs";
@@ -15,6 +15,13 @@ import { STATE, availabilityFor, emptyReason, forMeOnly, sealFor } from "../help
 import { CONDITION_RULES, CONDITIONS } from "../helpers/conditions.mjs";
 import { extractQueryChips, mergeChipFilters } from "../helpers/grimoire-chips.mjs";
 import { findByName, seeAlso } from "../helpers/grimoire-links.mjs";
+import { chatCardBlocks, chatCardHtml, paragraphs, stripLeadingName } from "../helpers/grimoire-chat.mjs";
+import { buildMentionMatcher, linkedHtml, segmentHtml, splitMentions } from "../helpers/grimoire-mentions.mjs";
+
+/** Quantos itens a pilha do "Voltar" guarda (spec chat-e-links, GR-79). */
+const HISTORY_LIMIT = 20;
+/** Parágrafo do livro que abre o bloco de efeitos de uma condição ("Efeitos: …", "Efeito."). */
+const EFFECTS_HEAD = /^efeitos?\b/i;
 import { trainingReadingForItem, trainingReadingForSkill } from "../helpers/skill-training.mjs";
 import { affinityMeets } from "../helpers/affinity-rules.mjs";
 import { affinityLineFor, affinityParagraph } from "../helpers/affinity-powers.mjs";
@@ -72,6 +79,7 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 			castRitual: GrimoireApp.#castRitual,
 			toggleOnlyWished: GrimoireApp.#toggleOnlyWished,
 			pickRelated: GrimoireApp.#pickRelated,
+			historyBack: GrimoireApp.#historyBack,
 			dismissChip: GrimoireApp.#dismissChip,
 			quickInsert: GrimoireApp.#quickInsert,
 			curseItem: GrimoireApp.#curseItem,
@@ -110,9 +118,11 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 	#dismissedChips = new Set(); // chips da busca desfeitos pelo jogador (voltam a valer como texto)
 
 	/** Abre (ou traz para a frente) o Grimório. `tab`, `query`, `uuid` e `name` (+ `form`; `kind` para condição, poder ou perícia) posicionam a janela; `actor` define o personagem; `forMe` liga ou desliga o "Para mim". */
-	static async open({ tab = null, query = null, uuid = null, name = null, form = null, actor = null, forMe = null, kind = null } = {}) {
+	static async open({ tab = null, query = null, uuid = null, name = null, form = null, actor = null, forMe = null, kind = null, section = null, push = false } = {}) {
 		const app = GrimoireApp.instance ?? (GrimoireApp.instance = new GrimoireApp());
 		await app.#restore();
+		if (push && app.rendered) app.#pushHistory(); // veio de um link: o item de onde partiu fica para o "Voltar"
+		app.#pendingSection = section;
 		if (actor) app.#actorId = actor.id;
 		if (typeof forMe === "boolean") app.#forMe = forMe;
 		if (tab) app.#tab = tab;
@@ -122,6 +132,87 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 		app.#pendingFocusSearch = true;
 		await app.render({ force: true });
 		return app;
+	}
+
+	/* ---- links cruzados e "Voltar" (spec chat-e-links, Fase 2) ---- */
+
+	#history = [];
+	#pendingSection = null;
+	#matcherFor = null;
+	#matcher = null;
+
+	/** Localizador de menções do índice atual (refeito quando o índice muda). */
+	#mentionMatcher() {
+		if (!this.#index) return null;
+		if (this.#matcherFor !== this.#index) {
+			this.#matcher = buildMentionMatcher(this.#index);
+			this.#matcherFor = this.#index;
+		}
+		return this.#matcher;
+	}
+
+	/** Guarda o item aberto agora para o "Voltar". */
+	#pushHistory() {
+		const entry = this.#selected && this.#index?.find((e) => e.uuid === this.#selected);
+		if (!entry || this.#history.at(-1)?.uuid === entry.uuid) return;
+		this.#history.push({ uuid: entry.uuid, name: entry.name, tab: this.#tab, form: this.#form });
+		if (this.#history.length > HISTORY_LIMIT) this.#history.shift();
+	}
+
+	#goBack() {
+		const prev = this.#history.pop();
+		if (!prev) return;
+		this.#query = "";
+		const input = this.element.querySelector(".op-gr-search input");
+		if (input) input.value = "";
+		this.#filters = emptyFilters();
+		this.#onlyActive = false;
+		this.#tab = prev.tab;
+		this.#selected = prev.uuid;
+		this.#form = prev.form;
+		this.#drawer = true;
+		this.#pendingSection = null;
+		this.#rerender();
+	}
+
+	static #historyBack() {
+		this.#goBack();
+	}
+
+	/** Troca, no texto da leitura, o nome de condição, ritual, poder e perícia por link (primeira ocorrência por parágrafo). */
+	#linkifyReading(root) {
+		const matcher = this.#mentionMatcher();
+		const entry = this.#index?.find((e) => e.uuid === this.#selected);
+		if (!matcher || !entry) return;
+		const seenByBlock = new Map();
+		for (const container of root.querySelectorAll(".op-gr-read-body .op-gr-text, .op-gr-read-body .op-gr-rule")) {
+			if (container.dataset.grLinked) continue;
+			container.dataset.grLinked = "1";
+			const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT);
+			const nodes = [];
+			for (let n = walker.nextNode(); n; n = walker.nextNode()) if (n.nodeValue.trim() && !n.parentElement?.closest("a, button, .op-gr-link")) nodes.push(n);
+			for (const node of nodes) {
+				const block = node.parentElement.closest("p, li, h1, h2, h3, h4, h5, h6, td, blockquote, div") ?? container;
+				let seen = seenByBlock.get(block);
+				if (!seen) seenByBlock.set(block, (seen = new Set()));
+				const segments = splitMentions(node.nodeValue, matcher, { self: entry.name, seen });
+				if (!segments.some((s) => s.kind)) continue;
+				const holder = document.createElement("template");
+				holder.innerHTML = segments.map(segmentHtml).join("");
+				node.replaceWith(holder.content);
+			}
+		}
+	}
+
+	/** Rola até a parte pedida do item aberto ("effects": o bloco de Efeitos da condição, ou a regra) e a destaca um instante. */
+	#revealSection(section) {
+		const body = this.element?.querySelector(".op-gr-read-body");
+		if (!body || section !== "effects") return;
+		const heads = [...body.querySelectorAll(".op-gr-text p, .op-gr-text li, .op-gr-text h1, .op-gr-text h2, .op-gr-text h3, .op-gr-text h4, .op-gr-block h3")];
+		const target = heads.find((el) => EFFECTS_HEAD.test(el.textContent.trim())) ?? body.querySelector(".op-gr-rule") ?? body;
+		target.scrollIntoView?.({ block: "start", behavior: "smooth" });
+		target.classList.add("op-gr-flash");
+		setTimeout(() => target.classList.remove("op-gr-flash"), 1600);
 	}
 
 	static toggle() {
@@ -367,6 +458,8 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 			emptyText: q ? t("op.grimoire.noResultsFor", { q }) : t("op.grimoire.noResults"),
 			packsNote: this.#tab === "ritual" && !game.packs.get(`${SYSTEM}.rituals`) ? t("op.grimoire.packFallback") : "",
 			drawer: this.#drawer,
+			canGoBack: this.#history.length > 0,
+			backLabel: this.#history.length ? t("op.grimoire.historyBack", { name: this.#history.at(-1).name }) : "",
 			accentStyle: `--gr-accent:${theme.accent};--gr-on-accent:${theme.onAccent};--gr-ink:${theme.ink};--gr-edge:${theme.edge};`,
 		});
 		const wantsReading = !options.parts || options.parts.includes("reading");
@@ -610,12 +703,19 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 			this.#pendingFocusSearch = false;
 			requestAnimationFrame(() => root.querySelector(".op-gr-search input")?.focus());
 		}
+		this.#linkifyReading(root);
+		if (this.#pendingSection) {
+			const section = this.#pendingSection;
+			this.#pendingSection = null;
+			requestAnimationFrame(() => this.#revealSection(section));
+		}
 		const row = root.querySelector(".op-gr-row.is-selected");
 		row?.scrollIntoView?.({ block: "nearest" });
 	}
 
 	async _onClose(options) {
 		clearTimeout(this.#saveTimer);
+		this.#history = [];
 		await game.settings.set(SYSTEM, "grimoireState", this.#state()).catch(() => {});
 		return super._onClose?.(options);
 	}
@@ -636,6 +736,7 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
 	/** Abre o item na leitura, limpando busca e filtros. */
 	#goTo(entry) {
+		this.#pushHistory();
 		this.#query = "";
 		const input = this.element.querySelector(".op-gr-search input");
 		if (input) input.value = "";
@@ -672,6 +773,11 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
 	#onKey(ev) {
 		const root = this.element;
+		if (ev.altKey && ev.key === "ArrowLeft" && this.#history.length) {
+			ev.preventDefault();
+			ev.stopPropagation();
+			return this.#goBack();
+		}
 		const inInput = ev.target.matches("input, select, textarea");
 		const width = root.querySelector(".window-content")?.clientWidth ?? root.clientWidth;
 		const action = keyAction(ev, { inInput, hasQuery: Boolean(this.#query), drawerOpen: this.#drawer && layoutFor(width) === "stacked", onTabs: Boolean(ev.target.closest?.(".op-gr-tabs")) });
@@ -710,6 +816,7 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 	#setTab(id) {
 		if (id === this.#tab) return;
 		this.#tab = id;
+		this.#history = [];
 		this.#selected = null;
 		this.#form = "basic";
 		this.#drawer = false;
@@ -726,6 +833,7 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 	}
 
 	static #selectItem(event, target) {
+		this.#history = []; // escolher na lista começa um caminho novo
 		this.#selected = target.dataset.uuid;
 		this.#form = "basic";
 		this.#drawer = true;
@@ -867,14 +975,55 @@ export class GrimoireApp extends HandlebarsApplicationMixin(ApplicationV2) {
 		}
 	}
 
+	/** Rótulos do cartão do chat, na língua de quem envia. */
+	#chatLabels() {
+		return {
+			facts: t("op.grimoire.chat.facts"), basic: t("op.grimoire.chat.basic"), student: t("op.grimoire.chat.student"), true: t("op.grimoire.chat.true"),
+			rule: t("op.grimoire.chat.rule"), requirement: t("op.grimoire.chat.requirement"), effect: t("op.grimoire.chat.effect"), description: t("op.grimoire.chat.description"),
+			seeAlso: t("op.grimoire.chat.seeAlso"), openInGrimoire: t("op.grimoire.chat.openInGrimoire"),
+			requiresCircle: t("op.grimoire.chat.requiresCircle", { n: "{n}" }), requiresAffinity: t("op.grimoire.chat.requiresAffinity"), requiresAffinityWith: t("op.grimoire.chat.requiresAffinityWith", { name: "{name}" }),
+		};
+	}
+
+	/** Cartão completo do item (spec chat-e-links, Parte A): os mesmos dados da leitura, sem corte. `onlyForm`: só uma forma do ritual. */
+	async #chatCard(entry, { onlyForm = null } = {}) {
+		const doc = await fromUuid(entry.uuid).catch(() => null);
+		const labels = this.#chatLabels();
+		const resource = game.settings.get(SYSTEM, "globalPlayingWithoutSanity") ? "PD" : "PE";
+		const head = { uuid: entry.uuid, name: entry.name, img: entry.img, source: SOURCE_LABELS[entry.source] ?? "", elementClass: entry.element ? `is-${entry.element}` : "" };
+		const kind = entry.kind;
+		let data;
+		if (kind === "ritual") {
+			head.sub = `${entry.circle}º círculo · ${ELEMENT_LABELS[entry.element] ?? ""}`;
+			const forms = ritualForms(doc?.system?.description ?? "", entry.circle, { studentForm: entry.studentForm, trueForm: entry.trueForm });
+			data = { kind, resource, forms, onlyForm: forms[onlyForm] ? onlyForm : null, cells: ritualFactCells(entry, { resource }) };
+		} else if (kind === "power") {
+			head.sub = [ABILITY_TYPE_LABELS[entry.abilityType], entry.pathName, entry.className].filter(Boolean).join(" · ");
+			data = { kind, prerequisite: entry.prerequisite, cells: [entry.cost ? { label: t("op.grimoire.cost"), value: `${entry.cost} ${entry.costType}` } : null, entry.activation ? { label: t("op.grimoire.f.activation"), value: ACTIVATION_LABELS[entry.activation] ?? entry.activation } : null].filter(Boolean), body: paragraphs(doc?.system?.description) };
+		} else if (kind === "curse") {
+			head.sub = `${CURSE_APPLIES_LABELS[entry.curseKind] ?? ""} · ${ELEMENT_LABELS[entry.element] ?? ""}`;
+			const useCost = CURSES[entry.curseKey]?.use?.cost;
+			data = { kind, cells: [useCost ? { label: t("op.grimoire.cost"), value: `${useCost} ${resource}` } : null].filter(Boolean), body: paragraphs(doc?.system?.description) };
+		} else if (kind === "skill") {
+			head.sub = t("op.grimoire.skillSub");
+			data = { kind, body: paragraphs(doc?.text?.content) };
+		} else {
+			head.sub = CONDITION_CATEGORIES[entry.category] ?? "Condição";
+			const html = doc?.text?.content ?? "";
+			const key = Object.entries(CONDITIONS).find(([, def]) => def.name === entry.name)?.[0];
+			data = { kind: "condition", rule: shortConditionRule(html, key ? CONDITION_RULES[key] : null, { name: entry.name }), sections: conditionBlocks(html).map((b) => (b.title ? b : { ...b, text: stripLeadingName(b.text, entry.name) })), related: seeAlso(entry, this.#index ?? []).map((r) => ({ kind: r.kind, name: r.name })) };
+		}
+		const matcher = this.#mentionMatcher();
+		const linker = matcher ? (text) => linkedHtml(text, matcher, { self: entry.name }) : null;
+		return chatCardHtml(head, chatCardBlocks(data, labels), labels, { kind, linker });
+	}
+
 	static async #sendChat(event, target) {
 		const entry = this.#index?.find((e) => e.uuid === this.#selected);
 		if (!entry) return;
 		const toGM = target.dataset.whisper === "gm";
 		const actor = this.#actor;
-		const sub = entry.kind === "curse" ? `${CURSE_APPLIES_LABELS[entry.curseKind] ?? ""} · ${ELEMENT_LABELS[entry.element] ?? ""}` : entry.kind === "skill" ? t("op.grimoire.skillSub") : entry.kind === "ritual" ? `${entry.circle}º círculo · ${ELEMENT_LABELS[entry.element] ?? ""}` : entry.kind === "power" ? ABILITY_TYPE_LABELS[entry.abilityType] : CONDITION_CATEGORIES[entry.category] ?? "Condição";
-		const rule = entry.kind === "condition" ? escapeHtml(shortConditionRule(entry.summary)) : escapeHtml(entry.summary);
-		const content = `<div class="op-gr-card">${entry.img ? `<img src="${escapeHtml(entry.img)}" alt="" width="48" height="48">` : ""}<div><strong>@UUID[${entry.uuid}]{${escapeHtml(entry.name)}}</strong><br><span class="op-gr-card-sub">${escapeHtml(sub)}</span><p>${rule}${entry.summary?.length >= 160 ? "…" : ""}</p></div></div>`;
+		const content = await this.#chatCard(entry, { onlyForm: target.dataset.scope === "form" ? this.#form : null });
 		const data = { content, speaker: ChatMessage.getSpeaker({ actor: actor ?? undefined }) };
 		if (toGM) data.whisper = ChatMessage.getWhisperRecipients("GM").map((u) => u.id);
 		await ChatMessage.create(data);

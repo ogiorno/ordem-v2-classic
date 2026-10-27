@@ -35,7 +35,7 @@ function addStylesheet() {
 
 /** Abre o Grimório no item de um link (`.op-gr-link`) ou de um ícone de condição. */
 function openFromElement(el) {
-	return openGrimoire({ tab: el.dataset.grimoireTab, kind: el.dataset.grimoireTab, name: el.dataset.grimoireName });
+	return openGrimoire({ tab: el.dataset.grimoireTab, kind: el.dataset.grimoireTab, name: el.dataset.grimoireName, section: el.dataset.grimoireSection ?? null, push: true });
 }
 
 const SKIP_LINKING = "a, button, summary, input, textarea, select, script, style, header, .message-header, .dice-roll, .op-gr-link";
@@ -56,6 +56,7 @@ export function linkConditionMentions(root) {
 			a.className = "op-gr-link";
 			a.dataset.grimoireTab = "condition";
 			a.dataset.grimoireName = part.condition;
+			a.dataset.grimoireSection = "effects";
 			a.setAttribute("role", "button");
 			a.tabIndex = 0;
 			a.textContent = part.text;
@@ -99,6 +100,7 @@ function registerConditionShortcuts() {
 			a.className = "effect-control op-gr-link";
 			a.dataset.grimoireTab = "condition";
 			a.dataset.grimoireName = name;
+			a.dataset.grimoireSection = "effects";
 			a.title = game.i18n.localize("op.grimoire.readCondition");
 			a.innerHTML = '<i class="fa-solid fa-book-skull" aria-hidden="true"></i>';
 			controls.prepend(a);

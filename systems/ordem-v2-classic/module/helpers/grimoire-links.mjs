@@ -9,10 +9,15 @@ export const LINK_TABS = Object.freeze({ condition: "condition", ritual: "ritual
 
 const escapeHtml = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
-/** Link que abre o Grimório no item. Só clicável com o ouvinte de `.op-gr-link` (grimoire.mjs). */
-export function grimoireLinkHtml({ kind, name, label = null }) {
+/**
+ * Link que abre o Grimório no item. Só clicável com o ouvinte de `.op-gr-link` (grimoire.mjs).
+ * `inline`: dentro de um texto (sem ícone nem caixa). `title`: dica. `section`: parte do item a mostrar (condição vai a "effects").
+ */
+export function grimoireLinkHtml({ kind, name, label = null, title = "", inline = false, section = null }) {
 	const tab = LINK_TABS[kind] ?? "condition";
-	return `<a class="op-gr-link" data-grimoire-tab="${tab}" data-grimoire-name="${escapeHtml(name)}" role="button" tabindex="0"><i class="fa-solid fa-book-skull" aria-hidden="true"></i> ${escapeHtml(label ?? name)}</a>`;
+	const target = section ?? (tab === "condition" ? "effects" : null);
+	const icon = inline ? "" : '<i class="fa-solid fa-book-skull" aria-hidden="true"></i> ';
+	return `<a class="op-gr-link${inline ? " is-inline" : ""}" data-grimoire-tab="${tab}" data-grimoire-name="${escapeHtml(name)}"${target ? ` data-grimoire-section="${escapeHtml(target)}"` : ""}${title ? ` title="${escapeHtml(title)}"` : ""} role="button" tabindex="0">${icon}${escapeHtml(label ?? name)}</a>`;
 }
 
 /** Regra de uma linha da condição que tem mecânica no sistema, ou `""` (condições só do livro não têm). */

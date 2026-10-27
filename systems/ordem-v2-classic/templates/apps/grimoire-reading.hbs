@@ -1,5 +1,6 @@
 <div class="op-gr-read" style="{{accentStyle}}">
 	<button type="button" class="op-gr-back" data-action="back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> {{localize "op.grimoire.back"}}</button>
+	{{#if canGoBack}}<button type="button" class="op-gr-hist" data-action="historyBack" title="Alt+←"><i class="fa-solid fa-arrow-rotate-left" aria-hidden="true"></i> {{backLabel}}</button>{{/if}}
 	{{#if reading}}
 	<div class="op-gr-read-body">
 		{{#if reading.isRitual}}
@@ -76,7 +77,7 @@
 		<span class="op-gr-split">
 			<button type="button" class="op-gr-btn{{#unless reading.canWish}}{{#unless reading.canCast}}{{#unless reading.isCurse}} is-primary{{/unless}}{{/unless}}{{/unless}}" data-action="sendChat" data-whisper="all"><i class="fa-solid fa-comment" aria-hidden="true"></i> {{localize "op.grimoire.sendChat"}}</button>
 			<button type="button" class="op-gr-btn op-gr-caret" data-action="toggleSendMenu" aria-haspopup="true" aria-label="{{localize 'op.grimoire.sendOptions'}}"><i class="fa-solid fa-caret-down" aria-hidden="true"></i></button>
-			<span class="op-gr-menu" hidden><button type="button" class="op-gr-btn" data-action="sendChat" data-whisper="gm">{{localize "op.grimoire.sendToGM"}}</button></span>
+			<span class="op-gr-menu" hidden><button type="button" class="op-gr-btn" data-action="sendChat" data-whisper="gm">{{localize "op.grimoire.sendToGM"}}</button>{{#if reading.isRitual}}<button type="button" class="op-gr-btn" data-action="sendChat" data-whisper="all" data-scope="form">{{localize "op.grimoire.sendForm"}}</button>{{/if}}</span>
 		</span>
 		<button type="button" class="op-gr-btn" data-action="copyLink"><i class="fa-solid fa-link" aria-hidden="true"></i> {{localize "op.grimoire.copyLink"}}</button>
 	</footer>
