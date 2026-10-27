@@ -170,3 +170,29 @@ export function shouldShowReactionButton({ type, eligibility, isOwnerOfDefender,
 	const sub = eligibility?.[type];
 	return Boolean(sub);
 }
+
+/**
+ * Ataques da mesma rodada que ainda esperam a reação do mesmo defensor.
+ * O defensor tem UMA reação por rodada: depois que ela é gasta num ataque, os outros
+ * ataques pendentes (ex.: 2º golpe de uma criatura com 2 ataques) não podem mais
+ * ser reagidos e precisam resolver sozinhos, senão o botão de dano fica travado.
+ *
+ * @param {Array<{id: string, reactionPending?: object|null, reactionApplied?: object|null}>} messages
+ * @param {object} params
+ * @param {string} params.defenderUuid
+ * @param {number} params.round
+ * @param {string} params.exceptId   Mensagem que acabou de gastar a reação
+ * @returns {string[]} ids das mensagens a resolver
+ */
+export function pendingSiblingIds(messages, { defenderUuid, round, exceptId }) {
+	return (messages ?? [])
+		.filter(
+			(m) =>
+				m.id !== exceptId &&
+				m.reactionPending &&
+				!m.reactionApplied &&
+				m.reactionPending.defenderUuid === defenderUuid &&
+				(m.reactionPending.round ?? 0) === (round ?? 0)
+		)
+		.map((m) => m.id);
+}

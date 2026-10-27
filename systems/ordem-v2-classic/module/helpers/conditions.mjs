@@ -45,7 +45,7 @@ export const CONDITION_RULES = Object.freeze({
 	noHealing: "Não recupera PV.",
 	burning: "No início do turno sofre 1d6 de dano de fogo; gastar uma ação padrão apaga as chamas.",
 	unconscious: "Indefeso (−5 na Defesa) e não pode realizar ações. Termina com qualquer efeito que cure pelo menos 1 PV.",
-	dying: "Com 0 PV. Ao iniciar três turnos morrendo na mesma cena, morre. Só termina com Medicina (DT 20) ou efeitos específicos.",
+	dying: "Com 0 PV. Ao iniciar três turnos morrendo na mesma cena, morre. Termina com Medicina (DT 20), ao receber cura (qualquer PV) ou por efeitos específicos.",
 });
 
 /** Nome/status usados nas regras de ritual → id do catálogo. */

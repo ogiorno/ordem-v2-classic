@@ -11,6 +11,7 @@ import {
 	getDodgeReactionBonus,
 	getReactionEligibility,
 	getSkillBonus,
+	pendingSiblingIds,
 	isMeleeAttack,
 	recomputeHit,
 } from "./reaction-helpers.mjs";
@@ -187,6 +188,7 @@ async function applyDodge({ msg, defender, round }) {
 		},
 	});
 	await defender.setFlag("ordem-v2-classic", "reactionUsedRound", round);
+	await _resolveSiblingPending({ msg, defender, round });
 	// rollAttack also persists hitResult onto the related item card so the damage
 	// button picks up hit/miss state across reloads (item.mjs:330). When dodge
 	// flips hit→miss we must update that card flag too, otherwise the attacker
@@ -227,6 +229,7 @@ async function applyBlock({ msg, defender, round }) {
 		},
 	});
 	await defender.setFlag("ordem-v2-classic", "reactionUsedRound", round);
+	await _resolveSiblingPending({ msg, defender, round });
 	if (revealed) await syncItemCardHitResult(msg, revealed);
 
 	ChatMessage.create({
@@ -236,6 +239,22 @@ async function applyBlock({ msg, defender, round }) {
 		}),
 		speaker: ChatMessage.getSpeaker({ actor: defender }),
 	});
+}
+
+/**
+ * A reação do defensor é uma por rodada: ao gastá-la, os outros ataques pendentes dele
+ * (2º golpe de uma série) resolvem sozinhos, liberando o botão de dano do cartão.
+ */
+async function _resolveSiblingPending({ msg, defender, round }) {
+	const snapshot = [...game.messages].map((m) => ({
+		id: m.id,
+		reactionPending: m.getFlag("ordem-v2-classic", "reactionPending") ?? null,
+		reactionApplied: m.getFlag("ordem-v2-classic", "reactionApplied") ?? null,
+	}));
+	for (const id of pendingSiblingIds(snapshot, { defenderUuid: defender.uuid, round, exceptId: msg.id })) {
+		const sibling = game.messages.get(id);
+		if (sibling) await _autoResolveStale({ msg: sibling, defender, round });
+	}
 }
 
 async function _autoResolveStale({ msg, defender, round }) {
@@ -348,6 +367,7 @@ async function applyCounterAttack({ msg, defender, payload, round }) {
 		},
 	});
 	await defender.setFlag("ordem-v2-classic", "reactionUsedRound", round);
+	await _resolveSiblingPending({ msg, defender, round });
 	if (revealed) await syncItemCardHitResult(msg, revealed);
 
 	// Await the narration message so it lands in chat before the counter-attack roll.

@@ -117,6 +117,7 @@ export class OrdemItem extends Item {
 			return;
 		}
 
+		try {
 		switch (action) {
 			case "attack": {
 				const rollAttack = await item.rollAttack({
@@ -178,9 +179,10 @@ export class OrdemItem extends Item {
 			case "teste":
 				break;
 		}
-
-		// Re-enable the button
-		button.disabled = false;
+		} finally {
+			// Re-enable the button (mesmo se a rolagem falhar, o clique não pode morrer)
+			button.disabled = false;
+		}
 	}
 
 	/**

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DYING_TURN_LIMIT, downedState, dyingTurnOutcome, massiveDamageDT, stabilizeDT, threatShouldDie, triggersMassiveDamage } from "../../module/helpers/death-rules.mjs";
+import { DYING_TURN_LIMIT, downedState, dyingTurnOutcome, healedOutOfDying, massiveDamageDT, stabilizeDT, threatShouldDie, triggersMassiveDamage } from "../../module/helpers/death-rules.mjs";
 
 test("Dano Massivo: DT 15 +2 para cada 10 pontos de dano", () => {
 	assert.equal(massiveDamageDT(9), 15);
@@ -66,4 +66,11 @@ test("cartão de dano: cada tipo tem cor própria e tipo desconhecido cai no cin
 	const { damageTypeColor } = await import("../../module/helpers/card-damage-rules.mjs");
 	assert.notEqual(damageTypeColor("impactDamage"), damageTypeColor("knowledgeDamage"));
 	assert.equal(damageTypeColor("naoExiste"), damageTypeColor(undefined));
+});
+
+test("curar qualquer PV de quem estava morrendo encerra Morrendo; a 0 PV continua", () => {
+	assert.equal(healedOutOfDying({ pv: 1, dying: true }), true);
+	assert.equal(healedOutOfDying({ pv: 8, dying: true }), true);
+	assert.equal(healedOutOfDying({ pv: 0, dying: true }), false);
+	assert.equal(healedOutOfDying({ pv: 5, dying: false }), false, "quem não estava morrendo não muda");
 });

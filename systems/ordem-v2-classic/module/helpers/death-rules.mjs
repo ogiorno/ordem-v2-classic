@@ -60,3 +60,8 @@ export function threatShouldDie({ hp, max }) {
 	if (hp === undefined || hp === null || hp === "") return false;
 	return Number(max) > 0 && Number(hp) <= 0;
 }
+
+/** Estava morrendo e agora tem PV (cura qualquer): sai de Morrendo e a contagem de turnos zera. */
+export function healedOutOfDying({ pv, dying }) {
+	return Boolean(dying) && !downedState({ pv }).dying;
+}

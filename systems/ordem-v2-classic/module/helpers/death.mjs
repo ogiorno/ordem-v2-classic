@@ -3,7 +3,7 @@
 // Roda no cliente do Mestre (ele tem permissão sobre as fichas).
 
 import { activeConditions, conditionEffectData } from "./conditions.mjs";
-import { DYING_TURN_LIMIT, STABILIZED_PV, downedState, dyingTurnOutcome, stabilizeDT, threatShouldDie, tokensAdjacent } from "./death-rules.mjs";
+import { DYING_TURN_LIMIT, STABILIZED_PV, downedState, healedOutOfDying, dyingTurnOutcome, stabilizeDT, threatShouldDie, tokensAdjacent } from "./death-rules.mjs";
 
 const SYSTEM = "ordem-v2-classic";
 const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -23,7 +23,12 @@ export async function syncDownedState(actor) {
 		if (dying && !isDying(actor)) { toCreate.push(conditionEffectData("dying")); becameDying = true; }
 		if (unconscious && !activeConditions(actor, "unconscious").length) toCreate.push(conditionEffectData("unconscious"));
 		if (toCreate.length) await actor.createEmbeddedDocuments("ActiveEffect", toCreate);
-		// Qualquer cura de pelo menos 1 PV encerra Inconsciente; Morrendo só sai com Medicina.
+		// Qualquer cura de pelo menos 1 PV encerra Morrendo (e zera a contagem de turnos) e Inconsciente.
+		if (healedOutOfDying({ pv: actor.system.PV?.value, dying: isDying(actor) })) {
+			await actor.deleteEmbeddedDocuments("ActiveEffect", activeConditions(actor, "dying").map((effect) => effect.id));
+			if (actor.getFlag(SYSTEM, "dyingTurns") !== undefined) await actor.unsetFlag(SYSTEM, "dyingTurns");
+			await ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<p>${escapeHtml(actor.name)} recebeu cura e <strong>sai de morrendo</strong>.</p>` });
+		}
 		if (!unconscious) {
 			const wake = activeConditions(actor, "unconscious").map((effect) => effect.id);
 			if (wake.length) {
