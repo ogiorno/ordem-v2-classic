@@ -11,7 +11,7 @@ Hooks.once("quenchReady", (quench) => {
 	quench.registerBatch(
 		"ordemparanormal.reactions",
 		(context) => {
-			const { describe, it, assert, before, after } = context;
+			const { describe, it, assert, before, after, beforeEach } = context;
 			installBatchGuards(context, { prefix: "[Quench]" });
 
 			// ------------------------------------------------------------
@@ -142,7 +142,7 @@ Hooks.once("quenchReady", (quench) => {
 			async function resetReactionState(defenders = []) {
 				const toDelete = [...game.messages].filter((m) => m.getFlag("ordem-v2-classic", "reactionPending"));
 				for (const m of toDelete) await m.delete();
-				for (const d of defenders) await d?.unsetFlag?.("ordemparanormal", "reactionUsedRound");
+				for (const d of defenders) await d?.unsetFlag?.("ordem-v2-classic", "reactionUsedRound");
 				if (game.combat) await game.combat.delete();
 			}
 
@@ -484,7 +484,7 @@ Hooks.once("quenchReady", (quench) => {
 
 				it("rejeita reação quando defender não-owner e não-GM", async () => {
 					const msg = await rollAndGetMsg();
-					const fakeUser = { isGM: false, id: "fake-non-owner" };
+					const fakeUser = { isGM: false, id: "fake-non-owner", hasRole: () => false };
 					await handleReaction({
 						sender: fakeUser,
 						payload: {
@@ -582,7 +582,7 @@ Hooks.once("quenchReady", (quench) => {
 					const msg = await rollAndGetMsg();
 					await msg.update({
 						flags: {
-							ordemparanormal: { hitResult: { ...msg.getFlag("ordem-v2-classic", "hitResult"), hit: false, revealed: true } },
+							"ordem-v2-classic": { hitResult: { ...msg.getFlag("ordem-v2-classic", "hitResult"), hit: false, revealed: true } },
 						},
 					});
 

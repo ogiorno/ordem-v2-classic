@@ -652,7 +652,8 @@ export class OrdemThreatSheet extends api.HandlebarsApplicationMixin(sheets.Acto
 
 		const value = () => Math.trunc(Number(input.value)) || 0;
 		const refresh = () => {
-			preview.innerHTML = `${game.i18n.localize("op.threat.base")} ${signed(base)} ${signed(value())} = ${formatTestHtml(dice, base + value())}`;
+			const modifier = value();
+			preview.innerHTML = `${game.i18n.localize("op.threat.base")} ${signed(base)} ${modifier === 0 ? "+0" : signed(modifier)} = ${formatTestHtml(dice, base + modifier)}`;
 		};
 		const commit = async (next) => {
 			this.closeBuffMenu();

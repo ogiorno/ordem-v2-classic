@@ -52,12 +52,15 @@ async function _runExpireTemporaryEffects(combat, updateData = {}) {
 		for (const effect of actor.allApplicableEffects()) {
 			if (effect.disabled || !effect.isTemporary) continue;
 			const dur = effect.duration;
-			if (!dur) continue;
+			const start = effect._source?.start;
+			if (!dur || !start || start.combat !== combat.id) continue;
+			const rounds = dur.units === "rounds" ? dur.value : null;
+			const turns = dur.units === "turns" ? dur.value : null;
 
 			const roundsLeft =
-				dur.startRound != null && dur.rounds != null ? dur.rounds - (nextRound - dur.startRound) : Infinity;
-			let roundsElapsed = dur.startRound != null ? nextRound - dur.startRound : 0;
-			let turnsElapsed = dur.startTurn != null ? nextTurn - dur.startTurn : 0;
+				start.round != null && rounds != null ? rounds - (nextRound - start.round) : Infinity;
+			let roundsElapsed = start.round != null ? nextRound - start.round : 0;
+			let turnsElapsed = start.turn != null ? nextTurn - start.turn : 0;
 			// Wrap-around: quando a rodada avança, `nextTurn` cai para 0 e pode
 			// ficar menor que `dur.startTurn`. Sem ajuste, `turnsElapsed` vira
 			// negativo e cancela parte do `roundsElapsed * turnsPerRound`,
@@ -67,7 +70,7 @@ async function _runExpireTemporaryEffects(combat, updateData = {}) {
 				roundsElapsed -= 1;
 			}
 			const totalTurns = roundsElapsed * turnsPerRound + turnsElapsed;
-			const turnsLeft = dur.turns != null ? dur.turns - totalTurns : Infinity;
+			const turnsLeft = turns != null ? turns - totalTurns : Infinity;
 			if (roundsLeft > 0 && turnsLeft > 0) continue;
 
 			const parent = effect.parent;

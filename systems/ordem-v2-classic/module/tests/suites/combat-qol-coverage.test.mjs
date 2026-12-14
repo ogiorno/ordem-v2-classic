@@ -499,7 +499,7 @@ Hooks.once("quenchReady", (quench) => {
 							name: "[combat-qol] Buff 1 round",
 							icon: "icons/svg/upgrade.svg",
 							changes: [],
-							duration: { rounds: 1, startRound: combat.round, startTurn: combat.turn },
+							duration: { value: 1, units: "rounds" },
 						},
 					]);
 					assert.isTrue(agentB.effects.has(effect.id), "effect exists before the advance");
@@ -532,7 +532,7 @@ Hooks.once("quenchReady", (quench) => {
 							name: "[combat-qol] Buff 2 rounds",
 							icon: "icons/svg/upgrade.svg",
 							changes: [],
-							duration: { rounds: 2, startRound: combat.round, startTurn: combat.turn },
+							duration: { value: 2, units: "rounds" },
 						},
 					]);
 					// Avança 2 turnos → round 2. `awaitExpire()` aguarda o delete async
@@ -864,7 +864,7 @@ Hooks.once("quenchReady", (quench) => {
 							name: "[combat-qol] Wrap-test 2 turns",
 							icon: "icons/svg/upgrade.svg",
 							changes: [],
-							duration: { rounds: null, turns: 2, startRound: combat.round, startTurn: combat.turn },
+							duration: { value: 2, units: "turns" },
 						},
 					]);
 					assert.isTrue(agentB.effects.has(effect.id), "created");

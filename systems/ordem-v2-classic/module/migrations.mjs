@@ -11,6 +11,7 @@
  */
 export async function migrateWorld({ bypassVersionCheck = false } = {}) {
 	const gameVersion = game.system.version;
+	let failed = false;
 
 	const actors = game.actors
 		.map((a) => [a, true])
@@ -22,13 +23,14 @@ export async function migrateWorld({ bypassVersionCheck = false } = {}) {
 			const flags = { bypassVersionCheck, persistSourceMigration: false };
 			const source = valid ? actor.toObject() : game.data.actors.find((a) => a._id === actor.id);
 			const version = actor._stats.systemVersion; // Version in which the sheet is created.
-			const updateData = migrateActorData(actor, source, flags, { actorUuid: actor.uuid });
+			const updateData = await migrateActorData(actor, source, {}, flags, { actorUuid: actor.uuid });
 			if (!foundry.utils.isEmpty(updateData)) {
 				console.log(`Migrando os seus dados para a versão ${gameVersion}.`);
 				ui.notifications.info(`Migrando documento de Ator ${actor.name} (${version})`);
 				await actor.update(updateData, { enforceTypes: false, diff: valid, render: false });
 			}
 		} catch (err) {
+			failed = true;
 			err.message = `O sistema Ordem Paranormal falhou para o Ator ${actor.name}: ${err.message}`;
 			console.error(err);
 		}
@@ -43,6 +45,7 @@ export async function migrateWorld({ bypassVersionCheck = false } = {}) {
 				await item.update(itemUpdate, { enforceTypes: false, diff: true, render: false });
 			}
 		} catch (err) {
+			failed = true;
 			err.message = `O sistema Ordem Paranormal falhou para o Item ${item.name}: ${err.message}`;
 			console.error(err);
 		}
@@ -56,12 +59,13 @@ export async function migrateWorld({ bypassVersionCheck = false } = {}) {
 			try {
 				const source = tokenActor.toObject();
 				const flags = { bypassVersionCheck: false, persistSourceMigration: false };
-				const updateData = migrateActorData(tokenActor, source, flags, { actorUuid: tokenActor.uuid });
+				const updateData = await migrateActorData(tokenActor, source, {}, flags, { actorUuid: tokenActor.uuid });
 				if (!foundry.utils.isEmpty(updateData)) {
 					console.log(`Migrando token ${token.name} na cena ${scene.name}.`);
 					await tokenActor.update(updateData, { enforceTypes: false, diff: true, render: false });
 				}
 			} catch (err) {
+				failed = true;
 				err.message = `O sistema Ordem Paranormal falhou para o Token ${token.name}: ${err.message}`;
 				console.error(err);
 			}
@@ -69,7 +73,11 @@ export async function migrateWorld({ bypassVersionCheck = false } = {}) {
 	}
 
 	// Set the migration as complete
-	game.settings.set("ordem-v2-classic", "systemMigrationVersion", game.system.version);
+	if (failed) {
+		ui.notifications.error("A migração não foi concluída. Consulte o console para identificar os documentos com erro.", { permanent: true });
+		return;
+	}
+	await game.settings.set("ordem-v2-classic", "systemMigrationVersion", game.system.version);
 	ui.notifications.info(`Migração da versão ${gameVersion} está completa!`, { permanent: true });
 }
 

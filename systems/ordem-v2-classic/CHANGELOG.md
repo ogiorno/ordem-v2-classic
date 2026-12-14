@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.1.0](https://github.com/ogiorno/ordem-v2-classic/releases/tag/v2.1.0) (2026-12-14)
+
+### Novidades
+
+* **grimório:** cartões completos no chat e links cruzados.
+* **trilhas:** escolha na subida de nível, cartão de trilha recebida e quatro trilhas de Arquivos Secretos.
+* **morte e reações:** melhorias nos fluxos de morte, reações e condições.
+
+### Correções
+
+* **compatibilidade:** verificação no Foundry 14.371, incluindo clientes de jogadores, canvas e aprovação de macros.
+* **efeitos:** efeitos temporários de combate usam o formato de duração e início do Foundry 14.
+* **migração:** aguarda os dados migrados antes de atualizar atores e só registra conclusão após sucesso.
+* **ficha de ameaça:** a prévia de modificador vazio mostra +0.
+
 ## [2.0.1](https://github.com/ogiorno/ordem-v2-classic/releases/tag/v2.0.1) (2026-10-22)
 
 ### Novidades

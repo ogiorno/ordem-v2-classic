@@ -361,7 +361,7 @@ Hooks.once("ready", function () {
 		game.system.flags.needsMigrationVersion,
 		!foundry.utils.isNewerVersion(game.system.flags.needsMigrationVersion, cv)
 	);
-	if (cv && !foundry.utils.isNewerVersion(game.system.flags.needsMigrationVersion, cv)) {
+	if (cv && (cv === game.system.version || !foundry.utils.isNewerVersion(game.system.flags.needsMigrationVersion, cv))) {
 		console.log("Migração não é necessária.");
 		return;
 	}

@@ -30,10 +30,11 @@ const type = (root, selector, value) => {
 	const el = root.querySelector(selector);
 	if (!el) throw new Error(`campo ${selector} não existe na tela`);
 	el.value = value;
-	el.dispatchEvent(new Event("input", { bubbles: true }));
+	el.dispatchEvent(new Event(el.tagName === "SELECT" ? "change" : "input", { bubbles: true }));
 };
 
 async function setup(fn, { pd = 20, weapon = "Pistola Pesada" } = {}) {
+	await wait(400); // Aguarda a animação de fechamento do diálogo anterior.
 	return withActor(
 		{ name: "[AO] atirador", type: "agent", system: { nivel: { value: 12 }, attributes: { dex: { value: 3 }, str: { value: 2 }, vit: { value: 2 }, pre: { value: 3 }, int: { value: 2 } } } },
 		async (actor) => {
@@ -72,7 +73,7 @@ Hooks.once("quenchReady", (quench) => {
 					assert.match(text, /Para Bellum/);
 					assert.match(text, /Ataque Especial/);
 					assert.notMatch?.(text, /Mão Pesada/) ?? assert.ok(!/Mão Pesada/.test(text), "Mão Pesada é só corpo a corpo");
-					assert.ok(root.querySelector('input[name^="pool."]'), "contadores do Ataque Especial");
+					assert.ok(root.querySelector('select[name^="pool."]'), "contadores do Ataque Especial");
 					root.querySelector(".window-header [data-action=close]").click();
 					assert.equal(await pending, null);
 				}));
@@ -82,8 +83,8 @@ Hooks.once("quenchReady", (quench) => {
 					const before = balance(actor);
 					const pending = gun.rollAttack({ event: { shiftKey: false } });
 					const root = await dialog();
-					type(root, 'input[name^="pool."][name$=".attack"]', 1);
-					type(root, 'input[name^="pool."][name$=".damage"]', 2);
+					type(root, 'select[name^="pool."][name$=".attack"]', 1);
+					type(root, 'select[name^="pool."][name$=".damage"]', 2);
 					type(root, 'input[name="freeAttack"]', "+1");
 					type(root, 'input[name="freeDamage"]', "+1d4");
 					assert.match(root.querySelector("[data-total]").textContent, /^4 P[DE]/, "3 acúmulos = 2+1+1");
@@ -102,7 +103,7 @@ Hooks.once("quenchReady", (quench) => {
 					const count = game.messages.size;
 					const pending = gun.rollAttack({ event: { shiftKey: false } });
 					const root = await dialog();
-					type(root, 'input[name^="pool."][name$=".attack"]', 2);
+					type(root, 'select[name^="pool."][name$=".attack"]', 2);
 					root.querySelector(".window-header [data-action=close]").click();
 					assert.equal(await pending, null);
 					assert.equal(balance(actor), before);
@@ -115,7 +116,7 @@ Hooks.once("quenchReady", (quench) => {
 						const count = game.messages.size;
 						const pending = gun.rollAttack({ event: { shiftKey: false } });
 						const root = await dialog();
-						type(root, 'input[name^="pool."][name$=".attack"]', 3);
+						type(root, 'select[name^="pool."][name$=".attack"]', 3);
 						root.querySelector("button[data-action=attack]").click();
 						assert.equal(await pending, null);
 						assert.equal(balance(actor), 1);
@@ -130,7 +131,7 @@ Hooks.once("quenchReady", (quench) => {
 					await wait(200);
 					const pending = gun.rollAttack({ event: { shiftKey: false } });
 					const root = await dialog();
-					assert.equal(root.querySelector('input[name^="pool."]'), null);
+					assert.equal(root.querySelector('select[name^="pool."]'), null);
 					root.querySelector(".window-header [data-action=close]").click();
 					await pending;
 				}));
@@ -152,6 +153,7 @@ Hooks.once("quenchReady", (quench) => {
 					}]);
 					const pending = gun.rollAttack({ event: { shiftKey: false } });
 					const root = await dialog();
+					root.querySelector("details.op-ad-fold").open = true;
 					assert.match(root.innerText, /Ataque Furtivo/);
 					assert.match(root.innerText, /Modificação Certeira/);
 					const option = [...root.querySelectorAll("label.op-ad-row")].find((row) => row.innerText.includes("Ataque Furtivo"));
@@ -172,7 +174,7 @@ Hooks.once("quenchReady", (quench) => {
 				setup(async (actor, gun) => {
 					await actor.createEmbeddedDocuments("ActiveEffect", [conditionEffectData("grabbed")]);
 					const result = await gun.rollAttack({});
-					assert.match(result.roll.formula, /^1d20kh/, "Agarrado tira um dado do ataque do agente");
+					assert.match(result.roll.formula, new RegExp(`^${actor.system.attributes.dex.value - 1}d20kh`), "Agarrado tira um dado do ataque do agente");
 					assert.deepEqual(result.attackOptions.conditions.map((condition) => condition.name), ["Agarrado"]);
 					const message = game.messages.get(gun.lastAttackMessageId);
 					assert.match(message.flavor, /Agarrado/);
@@ -193,7 +195,7 @@ Hooks.once("quenchReady", (quench) => {
 					assert.equal(root.querySelector(".op-ad-condition"), null);
 					root.querySelector("button[data-action=attack]").click();
 					const result = await pending;
-					assert.match(result.roll.formula, /^2d20kh/, "o agente volta a rolar os dados sem a condição");
+					assert.match(result.roll.formula, new RegExp(`^${actor.system.attributes.dex.value}d20kh`), "o agente volta a rolar os dados sem a condição");
 					assert.deepEqual(result.attackOptions.conditions, []);
 				}));
 		});

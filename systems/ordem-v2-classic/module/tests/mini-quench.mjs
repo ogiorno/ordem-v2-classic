@@ -12,6 +12,7 @@ window.miniQuench = async function miniQuench(path) {
 		notEqual: (a, b, m) => a != b || fail(m ?? `esperava diferente de ${JSON.stringify(b)}`),
 		deepEqual: (a, b, m) => same(JSON.parse(JSON.stringify(a ?? null)), JSON.parse(JSON.stringify(b ?? null))) || fail(m ?? `esperava ${JSON.stringify(b)}, veio ${JSON.stringify(a)}`),
 		match: (s, re, m) => re.test(s) || fail(m ?? `${JSON.stringify(s)} não casa com ${re}`),
+		notMatch: (s, re, m) => !re.test(s) || fail(m ?? `${JSON.stringify(s)} não deveria casar com ${re}`),
 		isNull: (v, m) => v === null || fail(m ?? `esperava null, veio ${JSON.stringify(v)}`),
 		isAbove: (a, b, m) => a > b || fail(m ?? `esperava ${a} > ${b}`),
 		isBelow: (a, b, m) => a < b || fail(m ?? `esperava ${a} < ${b}`),
@@ -33,6 +34,8 @@ window.miniQuench = async function miniQuench(path) {
 		instanceOf: (v, C, m) => v instanceof C || fail(m ?? `esperava instância de ${C?.name}`),
 		lengthOf: (v, n, m) => v?.length === n || fail(m ?? `esperava length ${n}, veio ${v?.length}`),
 		property: (o, k, m) => (o != null && k in Object(o)) || fail(m ?? `esperava propriedade ${k}`),
+		notProperty: (o, k, m) => (o == null || !(k in Object(o))) || fail(m ?? `não esperava propriedade ${k}`),
+		doesNotThrow: (f) => f(),
 		include: (c, x, m) =>
 			(typeof c === "string" || Array.isArray(c) ? c.includes(x) : Object.entries(x).every(([k, v]) => c?.[k] === v)) ||
 			fail(m ?? `${JSON.stringify(c)} não inclui ${JSON.stringify(x)}`),
@@ -74,7 +77,8 @@ window.miniQuench = async function miniQuench(path) {
 
 	const results = [];
 	const chain = (s) => { const out = []; for (let x = s; x; x = x.parent) out.unshift(x); return out; };
-	const call = async (fns) => { for (const f of fns) await f(); };
+	const context = { timeout() {} };
+	const call = async (fns) => { for (const f of fns) await f.call(context); };
 	const runSuite = async (s) => {
 		try { await call(s.before); } catch (e) { results.push({ name: `${s.name} [before]`, ok: false, error: e.message }); return; }
 		for (const c of s.children) {
@@ -82,7 +86,7 @@ window.miniQuench = async function miniQuench(path) {
 			const full = chain(s).map((x) => x.name).join(" › ") + " › " + c.name;
 			try {
 				for (const a of chain(s)) await call(a.beforeEach);
-				await c.fn();
+				await c.fn.call(context);
 				results.push({ name: full, ok: true });
 			} catch (e) {
 				results.push({ name: full, ok: false, error: e.message });
