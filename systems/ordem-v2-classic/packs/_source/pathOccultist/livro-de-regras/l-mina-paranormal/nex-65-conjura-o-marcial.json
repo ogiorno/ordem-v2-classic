@@ -2,7 +2,7 @@
   "folder": "6yPboMVupPb1bBBL",
   "name": "NEX 65% - Conjuração Marcial",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/Conjura%C3%A7%C3%A3o%20Marcial.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/Conjura%C3%A7%C3%A3o%20Marcial.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

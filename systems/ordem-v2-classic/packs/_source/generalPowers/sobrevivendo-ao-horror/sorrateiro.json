@@ -1,7 +1,7 @@
 {
   "name": "Sorrateiro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/Sorrateiro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/Sorrateiro.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

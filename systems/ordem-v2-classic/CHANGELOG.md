@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/ogiorno/ordem-v2-classic/releases/tag/v2.1.1) (2026-12-14)
+
+### Correções
+
+* **compêndios:** corrige caminhos de imagens herdados do sistema original em armas, equipamentos, poderes, origens, classes e fichas.
+* **migração:** converte referências antigas de imagens quando há um arquivo correspondente no V2 Classic, preservando referências sem equivalente.
+
 ## [2.1.0](https://github.com/ogiorno/ordem-v2-classic/releases/tag/v2.1.0) (2026-12-14)
 
 ### Novidades

@@ -1,7 +1,7 @@
 {
   "name": "Encarar a Morte",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/death/encarar-a-morte.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/death/encarar-a-morte.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

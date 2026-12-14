@@ -2,7 +2,7 @@
   "name": "Patrocinador da Ordem",
   "type": "ability",
   "_id": "3OOUfgh9i5u67fEC",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/patrocinador-da-ordem.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/patrocinador-da-ordem.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

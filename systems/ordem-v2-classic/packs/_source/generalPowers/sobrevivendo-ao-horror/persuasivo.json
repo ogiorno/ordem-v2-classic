@@ -1,7 +1,7 @@
 {
   "name": "Persuasivo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/Persuasivo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/Persuasivo.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

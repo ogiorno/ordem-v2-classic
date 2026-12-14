@@ -1,7 +1,7 @@
 {
   "name": "Personalidade Esotérica",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/personalidade-esoterica.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/personalidade-esoterica.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

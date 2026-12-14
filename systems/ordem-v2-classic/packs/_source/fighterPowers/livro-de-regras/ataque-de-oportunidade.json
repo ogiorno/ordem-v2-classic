@@ -1,7 +1,7 @@
 {
   "name": "Ataque de Oportunidade",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Ataque%20de%20Oportunidade.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Ataque%20de%20Oportunidade.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

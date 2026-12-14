@@ -2,7 +2,7 @@
   "name": "Luto Habitual",
   "type": "ability",
   "_id": "UpoHRrow0i7kCFfU",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/luto-habitual.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/luto-habitual.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

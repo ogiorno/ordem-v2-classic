@@ -1,7 +1,7 @@
 {
   "name": "Pai de Pet",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/pai-de-pet.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/pai-de-pet.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

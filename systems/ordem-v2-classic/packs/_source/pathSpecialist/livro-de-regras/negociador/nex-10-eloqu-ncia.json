@@ -2,7 +2,7 @@
   "folder": "Fa9a35aqB8oqkXbE",
   "name": "NEX 10% - Eloquência",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Negociador/Eloqu%C3%AAncia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Negociador/Eloqu%C3%AAncia.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

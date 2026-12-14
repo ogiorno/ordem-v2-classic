@@ -1,7 +1,7 @@
 {
   "name": "Golpe Pesado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Golpe%20Pesado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Golpe%20Pesado.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

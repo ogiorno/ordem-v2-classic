@@ -2,7 +2,7 @@
   "name": "Terapia",
   "type": "ability",
   "_id": "p76NexkhmZB22Civ",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/terapia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/terapia.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

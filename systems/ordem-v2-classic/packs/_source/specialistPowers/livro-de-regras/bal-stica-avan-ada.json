@@ -1,7 +1,7 @@
 {
   "name": "Balística Avançada",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Bal%C3%ADstica%20Avan%C3%A7ada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Bal%C3%ADstica%20Avan%C3%A7ada.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

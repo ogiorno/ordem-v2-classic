@@ -2,7 +2,7 @@
   "folder": "FzdhLviTEbC02Uyi",
   "name": "NEX 65% - Improvisar",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/T%C3%A9cnico/Improvisar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/T%C3%A9cnico/Improvisar.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -1,7 +1,7 @@
 {
   "name": "Máscara de Gás",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/mascara-de-gas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/mascara-de-gas.svg",
   "system": {
     "description": "<p>Uma m&aacute;scara com filtro que cobre o rosto inteiro. Fornece +10 em testes de Fortitude contra efeitos que dependam de respira&ccedil;&atilde;o.</p>",
     "weight": 1,

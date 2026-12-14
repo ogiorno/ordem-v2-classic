@@ -1,7 +1,7 @@
 {
   "name": "Palavras de Devoção",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/palavras-de-devocao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/palavras-de-devocao.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

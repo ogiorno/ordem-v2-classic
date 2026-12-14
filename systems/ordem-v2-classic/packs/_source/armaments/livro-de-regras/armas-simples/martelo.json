@@ -1,7 +1,7 @@
 {
   "name": "Martelo",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/martelo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/martelo.svg",
   "system": {
     "description": "<p>Esta ferramenta comum pode ser usada como arma na falta de op&ccedil;&otilde;es melhores.</p>",
     "weight": 1,

@@ -1,7 +1,7 @@
 {
   "name": "Utensílio",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/utensilio.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/utensilio.svg",
   "system": {
     "description": "Your text here.",
     "weight": 1,

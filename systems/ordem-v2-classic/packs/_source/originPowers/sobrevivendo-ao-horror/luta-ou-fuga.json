@@ -2,7 +2,7 @@
   "name": "Luta ou Fuga",
   "type": "ability",
   "_id": "QsVufUV4gg8Cx0oa",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/luta-ou-fuga.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/luta-ou-fuga.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

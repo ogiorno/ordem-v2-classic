@@ -1,7 +1,7 @@
 {
   "name": "Especialista em Emergências",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/especialista-em-emergencias.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/especialista-em-emergencias.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

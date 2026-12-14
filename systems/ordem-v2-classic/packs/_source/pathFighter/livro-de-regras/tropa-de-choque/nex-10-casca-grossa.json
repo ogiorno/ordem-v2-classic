@@ -2,7 +2,7 @@
   "folder": "Zt0892Z29qDSodHi",
   "name": "NEX 10% - Casca Grossa",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Casca%20Grossa.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Casca%20Grossa.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

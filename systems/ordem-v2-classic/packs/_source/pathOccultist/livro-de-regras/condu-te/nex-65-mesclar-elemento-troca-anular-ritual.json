@@ -2,7 +2,7 @@
   "folder": "ht8EMXm53oYO1MK6",
   "name": "NEX 65% - Mesclar Elemento - troca Anular Ritual",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Especialista%20em%20Elemento.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Especialista%20em%20Elemento.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

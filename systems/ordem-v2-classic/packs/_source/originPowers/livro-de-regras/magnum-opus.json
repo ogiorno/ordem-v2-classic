@@ -2,7 +2,7 @@
   "name": "Magnum Opus",
   "type": "ability",
   "_id": "egxMo9bni7047euA",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/magnum-opus.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/magnum-opus.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

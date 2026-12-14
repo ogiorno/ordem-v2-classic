@@ -1,7 +1,7 @@
 {
   "name": "NEX 40% - Palavras-chave",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Parapsicologo/parapsicologo-40.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Parapsicologo/parapsicologo-40.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

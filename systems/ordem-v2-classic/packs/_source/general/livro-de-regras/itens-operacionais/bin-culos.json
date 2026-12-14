@@ -1,7 +1,7 @@
 {
   "name": "Binóculos",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/binoculos.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/binoculos.svg",
   "system": {
     "description": "<p>Estes bin&oacute;culos militares fornecem +5 em testes de Percep&ccedil;&atilde;o para observar coisas distantes.</p>",
     "weight": 1,

@@ -2,7 +2,7 @@
   "name": "A Culpa é das Estrelas",
   "type": "ability",
   "_id": "b50tgHOkc68QmAMA",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/a-culpa-e-das-estrelas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/a-culpa-e-das-estrelas.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

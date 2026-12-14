@@ -2,7 +2,7 @@
   "name": "Traços do Outro Lado",
   "type": "ability",
   "_id": "d7B80gTErt4jS4e4",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/tracos-do-outro-lado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/tracos-do-outro-lado.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

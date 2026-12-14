@@ -1,7 +1,7 @@
 {
   "name": "Na Trilha Certa",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Na%20Trilha%20Certa.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Na%20Trilha%20Certa.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

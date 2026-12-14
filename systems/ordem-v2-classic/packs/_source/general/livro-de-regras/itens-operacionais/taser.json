@@ -1,7 +1,7 @@
 {
   "name": "Taser",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/taser.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/taser.svg",
   "system": {
     "description": "<p>Um dispositivo de eletrochoque capaz de atordoar ou at&eacute; incapacitar um alvo. Voc&ecirc; pode gastar uma a&ccedil;&atilde;o padr&atilde;o para atingir um ser adjacente. O alvo sofre 1d6 pontos de dano de eletricidade e fica atordoado por uma rodada (Fortitude DT Agi evita). A bateria do taser dura dois usos.</p>",
     "chatDescription": "",

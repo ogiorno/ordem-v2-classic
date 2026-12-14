@@ -2,7 +2,7 @@
   "name": "Técnica Medicinal",
   "type": "ability",
   "_id": "ZzXaV9IqNXgN0xCY",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/tecnica-medicinal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/tecnica-medicinal.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

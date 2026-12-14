@@ -1,7 +1,7 @@
 {
   "name": "Machado",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/machado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/machado.svg",
   "system": {
     "description": "<p>Uma ferramenta importante para lenhadores e bombeiros, um machado pode causar ferimentos terr&iacute;veis.</p>",
     "weight": 1,

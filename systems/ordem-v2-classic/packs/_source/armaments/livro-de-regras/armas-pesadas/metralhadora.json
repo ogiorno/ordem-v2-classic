@@ -1,7 +1,7 @@
 {
   "name": "Metralhadora",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/metralhadora.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/metralhadora.svg",
   "system": {
     "description": "<p>Uma arma de fogo pesada, de uso militar. Para atacar com uma metralhadora, você precisa ter Força 4 ou maior ou gastar uma ação de movimento para apoiá-la em seu tripé ou suporte apropriado; caso contrário, sofre –5 em seus ataques. Uma metralhadora é uma arma <em>automática.</em></p>",
     "weight": 2,

@@ -1,7 +1,7 @@
 {
   "name": "Espada",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/espada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/espada.svg",
   "system": {
     "description": "<p>Uma arma medieval, como uma espada longa dos cavaleiros europeus ou uma cimitarra sarracena. Voc&ecirc; pode empunhar uma espada com uma m&atilde;o (dano 1d8) ou com as duas (dano 1d10).</p>",
     "chatDescription": "",

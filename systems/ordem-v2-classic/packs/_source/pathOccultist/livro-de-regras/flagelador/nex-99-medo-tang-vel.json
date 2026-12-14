@@ -2,7 +2,7 @@
   "folder": "p0PO4vWrBCx9Vmor",
   "name": "NEX 99% - Medo Tangível",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Flagelador/Medo%20Tang%C3%ADvel.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Flagelador/Medo%20Tang%C3%ADvel.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

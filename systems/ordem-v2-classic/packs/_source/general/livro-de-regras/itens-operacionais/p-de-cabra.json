@@ -1,7 +1,7 @@
 {
   "name": "Pé de Cabra",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/pe-de-cabra.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/pe-de-cabra.svg",
   "system": {
     "description": "<p>Esta barra de ferro fornece +5 em testes de For&ccedil;a para arrombar portas. Pode ser usada em combate como um bast&atilde;o.</p>",
     "weight": 1,

@@ -1,7 +1,7 @@
 {
   "name": "Fuzil Alheio",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/fuzil-de-precisao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/fuzil-de-precisao.svg",
   "system": {
     "description": "<p>Com o ir e vir do Estrangeiro e seus Alheios, certas ferramentas alienígenas ficaram para trás. Entre elas, armas paranormais adquiridas por agentes de limpeza após a derrota de alguns desses monstros de “outro mundo”. Esta arma é um fuzil de precisão com mira telescópica e mira laser, que causa dano de Energia e não precisa de munição.</p>",
     "weight": 2,

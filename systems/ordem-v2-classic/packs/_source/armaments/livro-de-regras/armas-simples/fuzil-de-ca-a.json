@@ -1,7 +1,7 @@
 {
   "name": "Fuzil de Caça",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/fuzil-de-caca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/fuzil-de-caca.svg",
   "system": {
     "description": "<p>Esta arma de fogo é bastante popular entre fazendeiros, caçadores e atiradores esportistas.</p>",
     "weight": 2,

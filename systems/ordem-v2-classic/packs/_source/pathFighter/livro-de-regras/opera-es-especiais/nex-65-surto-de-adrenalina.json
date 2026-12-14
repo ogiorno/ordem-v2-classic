@@ -2,7 +2,7 @@
   "folder": "Ya1CUMabmZD5MjOX",
   "name": "NEX 65% - Surto de Adrenalina",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Surto%20de%20Adrenalina.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Surto%20de%20Adrenalina.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

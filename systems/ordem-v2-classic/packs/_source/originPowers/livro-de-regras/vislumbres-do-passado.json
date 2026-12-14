@@ -2,7 +2,7 @@
   "name": "Vislumbres do Passado",
   "type": "ability",
   "_id": "PSkfryfSDDPSHj7f",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/vislumbres-do-passado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/vislumbres-do-passado.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

@@ -2,7 +2,7 @@
   "name": "Estágio 4 - Pancada Forte",
   "type": "ability",
   "_id": "Bd8HCQ7NjetfvTqC",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/pancada-forte.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/pancada-forte.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

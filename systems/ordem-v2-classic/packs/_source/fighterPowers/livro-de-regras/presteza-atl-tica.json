@@ -1,7 +1,7 @@
 {
   "name": "Presteza Atlética",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Presteza%20Atl%C3%A9tica.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Presteza%20Atl%C3%A9tica.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

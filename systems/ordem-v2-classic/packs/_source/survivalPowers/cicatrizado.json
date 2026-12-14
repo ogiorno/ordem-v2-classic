@@ -2,7 +2,7 @@
   "name": "Cicatrizado",
   "type": "ability",
   "_id": "aOv0Oo7sBiBADEI4",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/cicatrizado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/cicatrizado.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

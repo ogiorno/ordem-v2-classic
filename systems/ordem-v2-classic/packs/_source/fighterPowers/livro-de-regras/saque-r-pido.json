@@ -1,7 +1,7 @@
 {
   "name": "Saque Rápido",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Saque%20R%C3%A1pido.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Saque%20R%C3%A1pido.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

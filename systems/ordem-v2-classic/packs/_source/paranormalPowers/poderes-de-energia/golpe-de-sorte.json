@@ -1,7 +1,7 @@
 {
   "name": "Golpe de Sorte",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/energy/golpe-de-sorte.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/energy/golpe-de-sorte.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

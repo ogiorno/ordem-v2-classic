@@ -1,7 +1,7 @@
 {
   "name": "Amuleto Sagrado",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/amuleto-sagrado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/amuleto-sagrado.svg",
   "system": {
     "description": "<p>Um utensílio especial (segue todas as regras de utensílios comuns, mas possui efeitos adicionais) na forma de shimenawa, rosário, fio de contas, contas de oração ou qualquer outro objeto que reforce sua fé e ajude a blindá-lo das desgraças do dia a dia. Fornece +2 em Religião e Vontade.</p>",
     "chatDescription": "",

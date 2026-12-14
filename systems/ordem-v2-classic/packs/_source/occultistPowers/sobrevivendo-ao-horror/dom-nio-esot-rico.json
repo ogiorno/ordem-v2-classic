@@ -1,7 +1,7 @@
 {
   "name": "Domínio Esotérico",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/dominio-esoterico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/dominio-esoterico.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

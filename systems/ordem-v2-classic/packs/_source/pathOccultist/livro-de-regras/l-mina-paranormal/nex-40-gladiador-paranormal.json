@@ -2,7 +2,7 @@
   "folder": "6yPboMVupPb1bBBL",
   "name": "NEX 40% - Gladiador Paranormal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/Gladiador%20Paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/Gladiador%20Paranormal.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

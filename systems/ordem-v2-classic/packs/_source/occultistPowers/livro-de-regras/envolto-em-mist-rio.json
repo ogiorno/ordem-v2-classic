@@ -1,7 +1,7 @@
 {
   "name": "Envolto em Mistério",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Envolto%20em%20Mist%C3%A9rio.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Envolto%20em%20Mist%C3%A9rio.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

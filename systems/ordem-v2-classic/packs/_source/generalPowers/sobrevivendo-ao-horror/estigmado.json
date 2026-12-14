@@ -1,7 +1,7 @@
 {
   "name": "Estigmado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/Estigmado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/Estigmado.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

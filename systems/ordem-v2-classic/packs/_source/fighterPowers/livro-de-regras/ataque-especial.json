@@ -1,7 +1,7 @@
 {
   "name": "Ataque Especial",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Ataque%20Especial.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Ataque%20Especial.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

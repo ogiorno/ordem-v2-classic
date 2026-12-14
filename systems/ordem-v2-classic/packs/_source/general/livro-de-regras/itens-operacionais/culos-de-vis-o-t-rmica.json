@@ -1,7 +1,7 @@
 {
   "name": "Óculos de Visão Térmica",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/oculos-de-visao-termica.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/oculos-de-visao-termica.svg",
   "system": {
     "description": "<p>Estes &oacute;culos eliminam a penalidade em testes por camuflagem.</p>",
     "chatDescription": "",

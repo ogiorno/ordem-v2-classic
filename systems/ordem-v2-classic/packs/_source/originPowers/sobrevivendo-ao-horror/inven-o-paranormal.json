@@ -2,7 +2,7 @@
   "name": "Invenção Paranormal",
   "type": "ability",
   "_id": "2FJ020QC8nBgahwy",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/invencao-paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/invencao-paranormal.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

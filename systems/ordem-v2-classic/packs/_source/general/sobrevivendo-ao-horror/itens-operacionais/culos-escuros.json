@@ -1,7 +1,7 @@
 {
   "name": "Óculos Escuros",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/oculos-escuros.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/oculos-escuros.svg",
   "system": {
     "description": "<p>Um personagem vestindo óculos escuros não pode ser ofuscado.</p>",
     "chatDescription": "",

@@ -2,7 +2,7 @@
   "name": "Desbravador",
   "type": "ability",
   "_id": "VHqzGr8zyNhew0Do",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/Desbravador.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/Desbravador.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

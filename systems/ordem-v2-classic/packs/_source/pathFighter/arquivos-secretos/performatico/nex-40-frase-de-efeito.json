@@ -3,7 +3,7 @@
   "name": "NEX 40% - Frase de Efeito",
   "type": "ability",
   "_id": "7HeC9HYzW2IitJo1",
-  "img": "systems/ordemparanormal/media/icons/paths/perfomatico.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/perfomatico.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

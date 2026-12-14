@@ -2,7 +2,7 @@
   "folder": "Zt0892Z29qDSodHi",
   "name": "NEX 40% - Cai Dentro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Cai%20Dentro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Cai%20Dentro.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

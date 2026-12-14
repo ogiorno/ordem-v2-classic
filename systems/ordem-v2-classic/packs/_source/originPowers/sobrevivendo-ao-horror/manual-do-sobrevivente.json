@@ -2,7 +2,7 @@
   "name": "Manual do Sobrevivente",
   "type": "ability",
   "_id": "8lokgu97wVAbuVcl",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/manual-do-sobrevivente.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/manual-do-sobrevivente.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

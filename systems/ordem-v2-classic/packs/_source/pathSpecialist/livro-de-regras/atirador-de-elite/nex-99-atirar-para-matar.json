@@ -2,7 +2,7 @@
   "folder": "vIAEiT4UJ4KWZoI1",
   "name": "NEX 99% - Atirar para Matar",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Atirar%20para%20Matar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Atirar%20para%20Matar.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

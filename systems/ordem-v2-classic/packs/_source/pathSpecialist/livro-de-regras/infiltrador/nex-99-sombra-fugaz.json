@@ -2,7 +2,7 @@
   "folder": "DgAGcPTJjdlKZetD",
   "name": "NEX 99% - Sombra Fugaz",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Infiltrador/Sombra%20Fugaz.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Infiltrador/Sombra%20Fugaz.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

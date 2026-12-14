@@ -2,7 +2,7 @@
   "name": "Patrulha",
   "type": "ability",
   "_id": "2KhovwgUGGrNZvDo",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/Patrulha.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/Patrulha.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

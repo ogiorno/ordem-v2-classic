@@ -2,7 +2,7 @@
   "name": "Espírito Cívico",
   "type": "ability",
   "_id": "Kx67NHbBqqQqY2Zr",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/espirito-civico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/espirito-civico.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

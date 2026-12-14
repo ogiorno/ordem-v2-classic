@@ -2,7 +2,7 @@
   "name": "Estágio 2 - Esotérico",
   "type": "ability",
   "_id": "zvFuPyiOgpt2lIlQ",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/esoterico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/esoterico.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -2,7 +2,7 @@
   "folder": "NMOyIu5qPUNyp5tk",
   "name": "NEX 99% - Máquina de Matar",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Aniquilador/Maquina_de_Matar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Aniquilador/Maquina_de_Matar.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

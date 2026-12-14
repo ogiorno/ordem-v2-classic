@@ -1,7 +1,7 @@
 {
   "name": "Ciente das Cicatrizes",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/ciente-das-cicatrizes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/ciente-das-cicatrizes.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

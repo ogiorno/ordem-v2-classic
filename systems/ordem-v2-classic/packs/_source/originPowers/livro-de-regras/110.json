@@ -2,7 +2,7 @@
   "name": "110%",
   "type": "ability",
   "_id": "3zV61Sn5YXD14ijK",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/110.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/110.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

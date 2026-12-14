@@ -2,7 +2,7 @@
   "folder": "S875WFSob1trpcCF",
   "name": "NEX 10% - Mente Sã",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Intuitivo/Mente%20S%C3%A3.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Intuitivo/Mente%20S%C3%A3.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

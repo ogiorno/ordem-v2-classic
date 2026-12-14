@@ -2,7 +2,7 @@
   "name": "Espelho Refletor",
   "type": "generalEquipment",
   "_id": "KbtI62cgwR71Wh2A",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-energia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-energia.svg",
   "system": {
     "using": {
       "state": true,

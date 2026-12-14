@@ -2,7 +2,7 @@
   "name": "Fome do Outro Lado",
   "type": "ability",
   "_id": "5Q5mR8jOtG1F0kh3",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/fome-do-outro-lado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/fome-do-outro-lado.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

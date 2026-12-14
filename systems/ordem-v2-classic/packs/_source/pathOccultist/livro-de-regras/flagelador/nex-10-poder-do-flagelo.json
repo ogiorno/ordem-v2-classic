@@ -2,7 +2,7 @@
   "folder": "p0PO4vWrBCx9Vmor",
   "name": "NEX 10% - Poder do Flagelo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Flagelador/Poder%20do%20Flagelo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Flagelador/Poder%20do%20Flagelo.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

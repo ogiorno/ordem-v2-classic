@@ -2,7 +2,7 @@
   "folder": "Ya1CUMabmZD5MjOX",
   "name": "NEX 10% - Iniciativa Aprimorada",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Iniciativa%20Aprimorada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Iniciativa%20Aprimorada.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

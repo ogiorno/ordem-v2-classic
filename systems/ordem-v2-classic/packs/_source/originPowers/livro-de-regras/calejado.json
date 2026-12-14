@@ -2,7 +2,7 @@
   "name": "Calejado",
   "type": "ability",
   "_id": "dbFqgUkt0dBtcM55",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/Calejado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/Calejado.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

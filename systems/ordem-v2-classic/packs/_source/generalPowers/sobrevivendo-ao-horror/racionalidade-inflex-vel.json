@@ -1,7 +1,7 @@
 {
   "name": "Racionalidade Inflexível",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/racionalidade-inflexivel.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/racionalidade-inflexivel.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

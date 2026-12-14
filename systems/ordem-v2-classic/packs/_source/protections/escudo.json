@@ -2,7 +2,7 @@
   "name": "Escudo",
   "type": "protection",
   "_id": "PwHukRbm0jtxJA7h",
-  "img": "systems/ordemparanormal/media/icons/protections/escudo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/protections/escudo.svg",
   "system": {
     "description": "<p>Um escudo medieval ou moderno, como aqueles usados por tropas de choque. Precisa ser empunhado em uma m&atilde;o e fornece Defesa +2. B&ocirc;nus na Defesa fornecido por um escudo acumula com o de uma prote&ccedil;&atilde;o. Para efeitos de profici&ecirc;ncia e penalidade por n&atilde;o profici&ecirc;ncia, escudos contam como prote&ccedil;&atilde;o pesada.</p>",
     "weight": 1,

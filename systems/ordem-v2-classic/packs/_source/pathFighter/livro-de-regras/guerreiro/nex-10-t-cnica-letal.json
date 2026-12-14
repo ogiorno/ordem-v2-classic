@@ -2,7 +2,7 @@
   "folder": "hWIJSF5wxtKlXPON",
   "name": "NEX 10% - Técnica Letal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Guerreiro/T%C3%A9cnica%20Letal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Guerreiro/T%C3%A9cnica%20Letal.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

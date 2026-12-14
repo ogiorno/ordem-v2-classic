@@ -1,7 +1,7 @@
 {
   "name": "Florete",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/florete.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/florete.svg",
   "system": {
     "description": "<p>Esta espada de lâmina fina e comprida é usada por esgrimistas. É uma <em>arma ágil</em>.</p>",
     "weight": 1,

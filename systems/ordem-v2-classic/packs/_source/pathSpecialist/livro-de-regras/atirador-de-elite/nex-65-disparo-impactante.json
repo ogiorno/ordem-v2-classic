@@ -2,7 +2,7 @@
   "folder": "vIAEiT4UJ4KWZoI1",
   "name": "NEX 65% - Disparo Impactante",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Disparo%20Impactante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Disparo%20Impactante.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

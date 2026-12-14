@@ -1,7 +1,7 @@
 {
   "name": "Besta",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/besta.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/besta.svg",
   "system": {
     "description": "<p>Esta arma da antiguidade exige uma a&ccedil;&atilde;o de movimento para ser recarregada a cada disparo.</p>",
     "weight": 2,

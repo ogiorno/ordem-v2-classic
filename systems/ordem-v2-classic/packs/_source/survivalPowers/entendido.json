@@ -2,7 +2,7 @@
   "name": "Estágio 4 - Entendido",
   "type": "ability",
   "_id": "jNDnb1eqrYlA9pk2",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/entendido.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/entendido.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

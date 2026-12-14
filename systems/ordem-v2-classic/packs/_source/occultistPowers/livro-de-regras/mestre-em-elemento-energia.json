@@ -1,7 +1,7 @@
 {
   "name": "Mestre em Elemento (Energia)",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Mestre%20em%20Elemento(ENERGIA).svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Mestre%20em%20Elemento(ENERGIA).svg",
   "system": {
     "id": 0,
     "abilityType": "class",

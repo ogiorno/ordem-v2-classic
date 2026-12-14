@@ -1,7 +1,7 @@
 {
   "name": "Ritual Predileto",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Ritual%20Predileto.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Ritual%20Predileto.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

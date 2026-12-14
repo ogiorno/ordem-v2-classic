@@ -1,7 +1,7 @@
 {
   "name": "Traçado Conjuratório",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/tracado-conjuratorio.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/tracado-conjuratorio.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

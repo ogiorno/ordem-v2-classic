@@ -1,7 +1,7 @@
 {
   "name": "Mentiroso Nato",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/mentiroso-nato.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/mentiroso-nato.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

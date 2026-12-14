@@ -2,7 +2,7 @@
   "name": "Através da Lente",
   "type": "ability",
   "_id": "1zYFmaCNdlkwhHuo",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/atraves-da-lente.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/atraves-da-lente.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

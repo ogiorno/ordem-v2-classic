@@ -1,7 +1,7 @@
 {
   "name": "Correria Desesperada",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/correria-desesperada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/correria-desesperada.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

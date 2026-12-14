@@ -1,7 +1,7 @@
 {
   "name": "Contatos Oportunos",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/contatos-oportunos.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/contatos-oportunos.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

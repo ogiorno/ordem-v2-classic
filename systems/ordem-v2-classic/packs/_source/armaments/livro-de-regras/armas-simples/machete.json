@@ -1,7 +1,7 @@
 {
   "name": "Machete",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/machete.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/machete.svg",
   "system": {
     "description": "<p>Uma l&acirc;mina longa, muito usada como ferramenta para abrir trilhas.</p>",
     "weight": 1,

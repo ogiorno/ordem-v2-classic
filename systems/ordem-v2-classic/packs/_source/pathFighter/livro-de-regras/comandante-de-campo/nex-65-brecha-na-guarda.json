@@ -2,7 +2,7 @@
   "folder": "nJ5eT2znSgOuCBxV",
   "name": "NEX 65% - Brecha na Guarda",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Brecha%20na%20Guarda.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Brecha%20na%20Guarda.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

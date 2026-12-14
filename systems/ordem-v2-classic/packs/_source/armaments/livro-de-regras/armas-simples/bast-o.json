@@ -1,7 +1,7 @@
 {
   "name": "Bastão",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/bastao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/bastao.svg",
   "system": {
     "description": "<p>Um cilindro de madeira maci&ccedil;a. Pode ser um taco de beisebol, um cacetete da pol&iacute;cia, uma tonfa ou apenas uma clava envolta em pregos ou arame farpado. Voc&ecirc; pode empunhar um bast&atilde;o com uma m&atilde;o (dano 1d6) ou com as duas (dano 1d8).</p>",
     "weight": 1,

@@ -1,7 +1,7 @@
 {
   "name": "Submetralhadora",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/submetralhadora.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/submetralhadora.svg",
   "system": {
     "description": "<p>Esta arma de fogo autom&aacute;tica pode ser empunhada com apenas uma m&atilde;o.</p>",
     "chatDescription": "",

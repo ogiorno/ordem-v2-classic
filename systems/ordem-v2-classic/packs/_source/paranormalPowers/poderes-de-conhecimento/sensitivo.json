@@ -1,7 +1,7 @@
 {
   "name": "Sensitivo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/knowledge/sensitivo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/knowledge/sensitivo.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

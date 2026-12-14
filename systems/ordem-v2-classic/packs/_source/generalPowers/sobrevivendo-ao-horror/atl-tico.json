@@ -1,7 +1,7 @@
 {
   "name": "Atlético",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/atletico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/atletico.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

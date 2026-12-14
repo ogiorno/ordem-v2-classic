@@ -1,7 +1,7 @@
 {
   "name": "Ferramentas Paranormais",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Ferramentas%20Paranormais.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Ferramentas%20Paranormais.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

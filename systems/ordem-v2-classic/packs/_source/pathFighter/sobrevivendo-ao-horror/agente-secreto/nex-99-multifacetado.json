@@ -3,7 +3,7 @@
   "name": "NEX 99% - Multifacetado",
   "type": "ability",
   "_id": "s0iDpWWjUcp20Ao5",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-99.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-99.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

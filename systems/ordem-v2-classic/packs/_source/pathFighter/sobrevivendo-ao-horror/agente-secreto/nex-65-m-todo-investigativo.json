@@ -2,7 +2,7 @@
   "folder": "AEQiidc9LGTECU7t",
   "name": "NEX 65% - Método Investigativo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-65.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-65.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

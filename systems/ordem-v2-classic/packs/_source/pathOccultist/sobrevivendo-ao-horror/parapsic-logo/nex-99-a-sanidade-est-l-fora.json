@@ -1,7 +1,7 @@
 {
   "name": "NEX 99% - A Sanidade Está Lá Fora",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Parapsicologo/parapsicologo-99.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Parapsicologo/parapsicologo-99.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

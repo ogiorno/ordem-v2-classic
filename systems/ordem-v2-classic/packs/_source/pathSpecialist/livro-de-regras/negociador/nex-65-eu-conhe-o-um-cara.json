@@ -2,7 +2,7 @@
   "folder": "Fa9a35aqB8oqkXbE",
   "name": "NEX 65% - Eu Conheço um Cara",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Negociador/Eu%20Conhe%C3%A7o%20um%20Cara.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Negociador/Eu%20Conhe%C3%A7o%20um%20Cara.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

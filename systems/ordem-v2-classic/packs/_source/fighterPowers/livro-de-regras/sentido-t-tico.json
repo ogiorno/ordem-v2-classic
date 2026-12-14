@@ -1,7 +1,7 @@
 {
   "name": "Sentido Tático",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Sentido%20T%C3%A1tico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Sentido%20T%C3%A1tico.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

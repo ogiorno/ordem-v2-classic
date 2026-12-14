@@ -2,7 +2,7 @@
   "folder": "p0PO4vWrBCx9Vmor",
   "name": "NEX 65% - Absorver Agonia",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Flagelador/Absorver%20Agonia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Flagelador/Absorver%20Agonia.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

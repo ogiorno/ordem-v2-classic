@@ -1,7 +1,7 @@
 {
   "name": "Bandoleira",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/bandoleira.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/bandoleira.svg",
   "system": {
     "description": "<p>Um cinto com bolsos e al&ccedil;as. Uma vez por rodada, voc&ecirc; pode sacar ou guardar um item em seu invent&aacute;rio como uma a&ccedil;&atilde;o livre.</p>",
     "weight": 1,

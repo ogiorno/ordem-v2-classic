@@ -2,7 +2,7 @@
   "name": "Faro para Pistas",
   "type": "ability",
   "_id": "E0XpI5jp7VFuJU70",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/faro-para-pistas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/faro-para-pistas.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

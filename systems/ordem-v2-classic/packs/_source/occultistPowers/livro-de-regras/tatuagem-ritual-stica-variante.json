@@ -1,7 +1,7 @@
 {
   "name": "Tatuagem Ritualística - Variante",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Tatuagem%20Ritual%C3%ADstica.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Tatuagem%20Ritual%C3%ADstica.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

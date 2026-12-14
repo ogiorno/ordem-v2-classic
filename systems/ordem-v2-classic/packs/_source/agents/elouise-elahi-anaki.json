@@ -2,7 +2,7 @@
   "name": "Elouise Elahi Anaki",
   "type": "agent",
   "_id": "IwJae37HUCjpYDkC",
-  "img": "systems/ordemparanormal/media/assets/sheets/token-elouise-elahi-anaki.webp",
+  "img": "systems/ordem-v2-classic/media/assets/sheets/token-elouise-elahi-anaki.webp",
   "system": {
     "PV": {
       "value": 28,
@@ -538,7 +538,7 @@
     "height": 1,
     "depth": 1,
     "texture": {
-      "src": "systems/ordemparanormal/media/assets/sheets/token-elouise-elahi-anaki.webp",
+      "src": "systems/ordem-v2-classic/media/assets/sheets/token-elouise-elahi-anaki.webp",
       "anchorX": 0.5,
       "anchorY": 0.75,
       "fit": "contain",
@@ -752,7 +752,7 @@
       "name": "Especialista",
       "type": "class",
       "_id": "5V18HNvViVYpSoKG",
-      "img": "systems/ordemparanormal/media/icons/classes/especialista.svg",
+      "img": "systems/ordem-v2-classic/media/icons/classes/especialista.svg",
       "system": {
         "id": 0,
         "description": "<p><strong>Um agente que confia mais em esperteza do que em força bruta. Um especialista se vale de conhecimento técnico, raciocínio rápido ou mesmo lábia para resolver mistérios e enfrentar o paranormal.</strong></p><p>Cientistas, inventores, pesquisadores e técnicos de vários tipos são exemplos de especialistas, que são tão variados quanto as áreas do conhecimento e da tecnologia. Alguns ainda preferem estudar en\u0002genharia social e se tornam excelentes espiões infiltrados, ou mesmo estudam técnicas especiais de combate como artes marciais e tiro a distância, aliando conheci\u0002mento técnico e habilidade.</p><p>O que une todos os especialistas é sua incrível capacidade de aprender e improvisar usando seu intelecto e conhecimento avançado, que pode tirar o grupo todo dos mais diversos tipos de enrascadas.</p><p><strong>Especialistas Famosos:</strong> Aaron, Arthur Cervero, Rubens Naluti, Elizabeth Webber, Samuel Norte, Chizue Akechi.</p>",
@@ -796,7 +796,7 @@
       "name": "Nerd Entusiasta",
       "type": "origin",
       "_id": "qd2OCVUP87LOHtK9",
-      "img": "systems/ordemparanormal/media/icons/origins/nerd-entusiasta.svg",
+      "img": "systems/ordem-v2-classic/media/icons/origins/nerd-entusiasta.svg",
       "system": {
         "id": 0,
         "description": "<p>Você pode encontrar esse conteúdo na <strong>página 13 do suplemento Sobrevivendo ao Horror</strong>.</p>",
@@ -828,7 +828,7 @@
       "name": "Bibliotecário",
       "type": "path",
       "_id": "5p6Jtug7wBZQlCRA",
-      "img": "systems/ordemparanormal/media/icons/paths/bibliotecario.svg",
+      "img": "systems/ordem-v2-classic/media/icons/paths/bibliotecario.svg",
       "system": {
         "id": 0,
         "preRequisite": "",
@@ -859,7 +859,7 @@
     {
       "name": "Amuleto Sagrado",
       "type": "generalEquipment",
-      "img": "systems/ordemparanormal/media/icons/equipments/accessories/amuleto-sagrado.svg",
+      "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/amuleto-sagrado.svg",
       "system": {
         "description": "<p>Um utensílio especial (segue todas as regras de utensílios comuns, mas possui efeitos adicionais) na forma de shimenawa, rosário, fio de contas, contas de oração ou qualquer outro objeto que reforce sua fé e ajude a blindá-lo das desgraças do dia a dia. Fornece +2 em Religião e Vontade.</p>",
         "chatDescription": "",
@@ -952,7 +952,7 @@
       "name": "Mochila Bonitinha",
       "type": "generalEquipment",
       "_id": "nPiczlGboHbfW4E5",
-      "img": "systems/ordemparanormal/media/icons/equipments/operational/mochila-militar.svg",
+      "img": "systems/ordem-v2-classic/media/icons/equipments/operational/mochila-militar.svg",
       "system": {
         "description": "<p>Uma mochila leve e de alta qualidade. Ela n&atilde;o usa nenhum espa&ccedil;o e aumenta sua capacidade de carga em 2 espa&ccedil;os.</p>",
         "chatDescription": "",
@@ -993,7 +993,7 @@
             "duplicateSource": null,
             "exportSource": null
           },
-          "img": "systems/ordemparanormal/media/icons/equipments/operational/mochila-militar.svg",
+          "img": "systems/ordem-v2-classic/media/icons/equipments/operational/mochila-militar.svg",
           "type": "base",
           "system": {
             "changes": [
@@ -1046,7 +1046,7 @@
       "name": "Notebook",
       "type": "generalEquipment",
       "_id": "DFjJLWmRmvqnFSDh",
-      "img": "systems/ordemparanormal/media/icons/equipments/accessories/notebook.svg",
+      "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/notebook.svg",
       "system": {
         "description": "<p>Um utens&iacute;lio especial. Como um celu\u0002lar, se tiver acesso a internet fornece +2 em testes de per&iacute;cia que envolvem adquirir informa&ccedil;&otilde;es. Al&eacute;m disso, por sua tela maior, pode ser usado para entre\u0002tenimento de forma mais agrad&aacute;vel; ao relaxar em cenas de interl&uacute;dio, voc&ecirc; recupera 1 ponto adicional de Sanidade. A luz do monitor ilumina em um cone de 4,5m. Tablets est&atilde;o inclusos como uma varia&ccedil;&atilde;o de notebook.</p>",
         "chatDescription": "",
@@ -1089,7 +1089,7 @@
       "name": "Bolsa de Apetrechos",
       "type": "generalEquipment",
       "_id": "DejLdHcMmiEVSe08",
-      "img": "systems/ordemparanormal/media/icons/equipments/accessories/chave-de-fenda-universal.svg",
+      "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/chave-de-fenda-universal.svg",
       "system": {
         "description": "<p>Esta ferramenta pode ser considerada um milagre da engenharia humana. Com ela em m&atilde;os, voc&ecirc; &eacute; capaz de resolver quase qualquer problema. Fornece +2 em testes de per&iacute;cia para criar ou reparar objetos, desde panelas de cozinha at&eacute; motores de avi&atilde;o. Tamb&eacute;m fornece o b&ocirc;nus se usada como item de apoio em situa&ccedil;&otilde;es especiais, como lidar com cabos para hackear um servidor.</p>",
         "chatDescription": "",
@@ -1128,7 +1128,7 @@
     {
       "name": "Revólver Compacto",
       "type": "armament",
-      "img": "systems/ordemparanormal/media/icons/armament/revolver-compacto.svg",
+      "img": "systems/ordem-v2-classic/media/icons/armament/revolver-compacto.svg",
       "system": {
         "description": "<p>Uma arma de baixo calibre, projetada para ser facilmente escondida no corpo. Se for treinado em Crime, você consegue carregar uma dessas armas sem que ela ocupe um espaço.</p>",
         "chatDescription": "",
@@ -1241,7 +1241,7 @@
     {
       "name": "NEX 10% - Conhecimento Prático",
       "type": "ability",
-      "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Bibliotecario/bibliotecario-10.svg",
+      "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Bibliotecario/bibliotecario-10.svg",
       "system": {
         "id": 0,
         "abilityType": "path",
@@ -1549,7 +1549,7 @@
     {
       "name": "Eclético",
       "type": "ability",
-      "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Ecl%C3%A9tico.svg",
+      "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Ecl%C3%A9tico.svg",
       "system": {
         "id": 0,
         "abilityType": "class",
@@ -1586,7 +1586,7 @@
     {
       "name": "Perito",
       "type": "ability",
-      "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Perito.svg",
+      "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Perito.svg",
       "system": {
         "id": 0,
         "abilityType": "class",
@@ -1623,7 +1623,7 @@
     {
       "name": "Plano de Fuga",
       "type": "ability",
-      "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/plano-de-fuga.svg",
+      "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/plano-de-fuga.svg",
       "system": {
         "id": 0,
         "abilityType": "class",

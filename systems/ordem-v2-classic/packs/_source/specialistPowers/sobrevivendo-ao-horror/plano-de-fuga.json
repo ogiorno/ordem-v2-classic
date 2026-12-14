@@ -1,7 +1,7 @@
 {
   "name": "Plano de Fuga",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/plano-de-fuga.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/plano-de-fuga.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

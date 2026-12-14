@@ -1,7 +1,7 @@
 {
   "name": "Kit de Perícia",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/kit-de-pericia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/kit-de-pericia.svg",
   "system": {
     "description": "<p>Um conjunto de ferramentas necess&aacute;rias para algumas per&iacute;cias ou usos de per&iacute;cias. Sem o kit, voc&ecirc; sofre &ndash;5 no teste. Existe um kit de per&iacute;cia para cada per&iacute;cia que exige este item</p>",
     "weight": 1,

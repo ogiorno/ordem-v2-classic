@@ -1,7 +1,7 @@
 {
   "name": "Mãos Rápidas",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/M%C3%A3os%20R%C3%A1pidas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/M%C3%A3os%20R%C3%A1pidas.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

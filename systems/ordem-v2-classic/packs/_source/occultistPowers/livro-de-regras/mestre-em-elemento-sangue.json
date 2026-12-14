@@ -1,7 +1,7 @@
 {
   "name": "Mestre em Elemento (Sangue)",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Mestre%20em%20Elemento(SANGUE).svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Mestre%20em%20Elemento(SANGUE).svg",
   "system": {
     "id": 0,
     "abilityType": "class",

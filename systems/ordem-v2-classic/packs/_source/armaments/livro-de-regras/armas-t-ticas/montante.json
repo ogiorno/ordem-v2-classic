@@ -1,7 +1,7 @@
 {
   "name": "Montante",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/montante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/montante.svg",
   "system": {
     "description": "<p>Enorme e pesada, esta espada de 1,5m de comprimento foi uma das armas mais poderosas em seu tempo.</p>",
     "weight": 2,

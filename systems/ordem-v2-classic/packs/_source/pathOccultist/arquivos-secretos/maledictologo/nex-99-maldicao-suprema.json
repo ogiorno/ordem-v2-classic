@@ -3,7 +3,7 @@
   "name": "NEX 99% - Maldição Suprema",
   "type": "ability",
   "_id": "EFo6njn7Xh1Q37E0",
-  "img": "systems/ordemparanormal/media/icons/paths/maledictologo.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/maledictologo.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

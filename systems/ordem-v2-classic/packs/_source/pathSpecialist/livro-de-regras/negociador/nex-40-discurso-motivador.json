@@ -2,7 +2,7 @@
   "folder": "Fa9a35aqB8oqkXbE",
   "name": "NEX 40% - Discurso Motivador",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Negociador/Discurso%20Motivador.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Negociador/Discurso%20Motivador.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

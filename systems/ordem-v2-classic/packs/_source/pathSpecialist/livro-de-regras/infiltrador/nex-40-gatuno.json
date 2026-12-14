@@ -2,7 +2,7 @@
   "folder": "DgAGcPTJjdlKZetD",
   "name": "NEX 40% - Gatuno",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Infiltrador/Gatuno.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Infiltrador/Gatuno.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

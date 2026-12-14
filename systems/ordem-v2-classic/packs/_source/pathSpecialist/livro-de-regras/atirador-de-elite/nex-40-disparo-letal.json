@@ -2,7 +2,7 @@
   "folder": "vIAEiT4UJ4KWZoI1",
   "name": "NEX 40% - Disparo Letal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Disparo%20Letal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Atirador%20de%20Elite/Disparo%20Letal.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

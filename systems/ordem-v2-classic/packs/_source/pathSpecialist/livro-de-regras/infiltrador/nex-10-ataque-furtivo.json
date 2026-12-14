@@ -2,7 +2,7 @@
   "folder": "DgAGcPTJjdlKZetD",
   "name": "NEX 10% - Ataque Furtivo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Infiltrador/Ataque%20Furtivo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Infiltrador/Ataque%20Furtivo.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

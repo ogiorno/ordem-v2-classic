@@ -1,7 +1,7 @@
 {
   "name": "Deixe os Sussurros Guiarem",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/deixe-os-sussurros-guiarem.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/deixe-os-sussurros-guiarem.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

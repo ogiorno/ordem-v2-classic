@@ -2,7 +2,7 @@
   "name": "Estágio 2 - Durão",
   "type": "ability",
   "_id": "YJGs8aWNCN8rg2G6",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/durao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/durao.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

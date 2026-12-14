@@ -2,7 +2,7 @@
   "name": "Conector de Membros",
   "type": "generalEquipment",
   "_id": "GYFZrmU39oq7CWJ0",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-sangue.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-sangue.svg",
   "system": {
     "using": {
       "state": true,

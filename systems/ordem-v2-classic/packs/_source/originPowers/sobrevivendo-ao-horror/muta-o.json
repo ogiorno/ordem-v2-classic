@@ -2,7 +2,7 @@
   "name": "Mutação",
   "type": "ability",
   "_id": "hHjC1QfkIe0RuflL",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/mutacao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/mutacao.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

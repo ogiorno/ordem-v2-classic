@@ -1,7 +1,7 @@
 {
   "name": "Sangue de Ferro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/blood/sangue-de-ferro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/blood/sangue-de-ferro.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

@@ -1,7 +1,7 @@
 {
   "name": "Mochileiro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Mochileiro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Mochileiro.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

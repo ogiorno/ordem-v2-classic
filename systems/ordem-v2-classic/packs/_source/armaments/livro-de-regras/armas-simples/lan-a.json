@@ -1,7 +1,7 @@
 {
   "name": "Lança",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/lanca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/lanca.svg",
   "system": {
     "description": "<p>Uma haste de madeira com uma ponta metálica afiada, a lança é uma arma arcaica, mas usada ainda hoje por artistas marciais. Pode ser arremessada.</p>",
     "weight": 1,

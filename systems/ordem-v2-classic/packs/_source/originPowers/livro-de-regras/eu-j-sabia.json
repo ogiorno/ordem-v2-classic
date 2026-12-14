@@ -2,7 +2,7 @@
   "name": "Eu Já Sabia",
   "type": "ability",
   "_id": "Drthw4YSxknmzLLG",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/eu-ja-sabia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/eu-ja-sabia.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

@@ -3,7 +3,7 @@
   "name": "NEX 65% - Decifrar à Distância",
   "type": "ability",
   "_id": "iNtMfSmwAw9eTlkz",
-  "img": "systems/ordemparanormal/media/icons/paths/criptologista-do-oculto.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/criptologista-do-oculto.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

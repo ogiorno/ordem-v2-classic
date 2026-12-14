@@ -1,7 +1,7 @@
 {
   "name": "Segurar o Gatilho",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Segurar%20o%20Gatilho.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Segurar%20o%20Gatilho.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

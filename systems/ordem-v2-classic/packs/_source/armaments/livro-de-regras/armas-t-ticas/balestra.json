@@ -1,7 +1,7 @@
 {
   "name": "Balestra",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/balestra.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/balestra.svg",
   "system": {
     "description": "<p>Uma besta pesada, capaz de disparos poderosos. Exige uma a&ccedil;&atilde;o de movimento para ser recarregada a cada disparo.</p>",
     "weight": 2,

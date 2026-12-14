@@ -2,7 +2,7 @@
   "name": "Ferramentas de Trabalho",
   "type": "ability",
   "_id": "oYoTpN8Aa1MSwsyw",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/ferramenta-de-trabalho.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/ferramenta-de-trabalho.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

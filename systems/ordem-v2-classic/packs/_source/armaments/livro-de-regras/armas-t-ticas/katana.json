@@ -1,7 +1,7 @@
 {
   "name": "Katana",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/katana.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/katana.svg",
   "system": {
     "description": "<p>Origin&aacute;ria do Jap&atilde;o, esta espada longa e levemente curvada transcendeu os s&eacute;culos. &Eacute; uma arma &aacute;gil. Se voc&ecirc; for veterano em Luta pode us&aacute;-la como uma arma de uma m&atilde;o.</p>",
     "weight": 2,

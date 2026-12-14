@@ -1,7 +1,7 @@
 {
   "name": "Mãos Firmes",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/maos-firmes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/maos-firmes.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -2,7 +2,7 @@
   "name": "Carregador Rápido",
   "type": "generalEquipment",
   "_id": "uktShJhgt1Nma9fJ",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/kit-de-pericia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/kit-de-pericia.svg",
   "system": {
     "using": {
       "state": true,

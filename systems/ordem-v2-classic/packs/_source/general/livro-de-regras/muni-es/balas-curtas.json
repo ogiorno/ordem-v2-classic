@@ -1,7 +1,7 @@
 {
   "name": "Balas Curtas",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/balas-curtas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/balas-curtas.svg",
   "system": {
     "description": "<p>Munição básica, usada em pistolas, revólveres e submetralhadoras. Um pacote de balas curtas dura duas cenas.</p>",
     "weight": 1,

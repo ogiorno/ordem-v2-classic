@@ -1,7 +1,7 @@
 {
   "name": "Provisões de Emergência",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/provisoes-de-emergencia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/provisoes-de-emergencia.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

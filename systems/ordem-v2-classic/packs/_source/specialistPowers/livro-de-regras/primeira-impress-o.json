@@ -1,7 +1,7 @@
 {
   "name": "Primeira Impressão",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Primeira%20Impress%C3%A3o.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Primeira%20Impress%C3%A3o.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -1,7 +1,7 @@
 {
   "name": "Acrobático",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/acrobatico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/acrobatico.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

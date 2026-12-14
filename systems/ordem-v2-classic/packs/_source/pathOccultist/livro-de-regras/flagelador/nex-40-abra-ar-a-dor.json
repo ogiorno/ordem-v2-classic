@@ -2,7 +2,7 @@
   "folder": "p0PO4vWrBCx9Vmor",
   "name": "NEX 40% - Abraçar a Dor",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Flagelador/Abra%C3%A7ar%20a%20Dor.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Flagelador/Abra%C3%A7ar%20a%20Dor.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -1,7 +1,7 @@
 {
   "name": "Corrente",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/corrente.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/corrente.svg",
   "system": {
     "description": "<p>Um pedaço de corrente grossa pode ser usado como uma arma bastante efetiva. A corrente fornece +2 em testes para desarmar e derrubar.</p>",
     "weight": 1,

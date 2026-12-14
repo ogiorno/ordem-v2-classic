@@ -1,7 +1,7 @@
 {
   "name": "Pensamento Tático",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/pensamento-tatico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/pensamento-tatico.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

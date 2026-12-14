@@ -2,7 +2,7 @@
   "name": "Dedicação",
   "type": "ability",
   "_id": "YPpGymnTHaIGQYfC",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/dedicacao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/dedicacao.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

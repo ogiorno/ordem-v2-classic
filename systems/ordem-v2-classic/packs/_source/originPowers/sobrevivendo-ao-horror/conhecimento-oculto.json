@@ -2,7 +2,7 @@
   "name": "Conhecimento Oculto",
   "type": "ability",
   "_id": "9gTiMZySiwto25Kr",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/conhecimento-oculto.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/conhecimento-oculto.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

@@ -2,7 +2,7 @@
   "name": "Câmera Obscura",
   "type": "generalEquipment",
   "_id": "KYJXum2ipOdxVYw8",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/camera-de-aura-paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/camera-de-aura-paranormal.svg",
   "system": {
     "using": {
       "state": true,

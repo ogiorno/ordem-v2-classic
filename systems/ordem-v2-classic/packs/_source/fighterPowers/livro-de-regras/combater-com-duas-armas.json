@@ -1,7 +1,7 @@
 {
   "name": "Combater com Duas Armas",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Combater%20com%20Duas%20Armas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Combater%20com%20Duas%20Armas.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

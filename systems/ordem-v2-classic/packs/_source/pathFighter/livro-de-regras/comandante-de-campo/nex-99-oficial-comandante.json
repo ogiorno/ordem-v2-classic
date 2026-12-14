@@ -2,7 +2,7 @@
   "folder": "nJ5eT2znSgOuCBxV",
   "name": "NEX 99% - Oficial Comandante",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Oficial%20Comandante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Oficial%20Comandante.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

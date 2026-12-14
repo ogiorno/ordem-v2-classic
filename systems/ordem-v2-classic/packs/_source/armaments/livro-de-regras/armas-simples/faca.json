@@ -1,7 +1,7 @@
 {
   "name": "Faca",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/faca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/faca.svg",
   "system": {
     "description": "<p>Uma l&acirc;mina longa e afiada, como uma navalha, uma faca de churrasco ou uma faca militar (facas de cozinha pequenas causam apenas 1d3 pontos de dano). &Eacute; uma arma &aacute;gil e pode ser arremessada.</p>",
     "weight": 1,

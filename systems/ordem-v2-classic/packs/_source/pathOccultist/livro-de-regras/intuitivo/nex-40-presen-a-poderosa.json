@@ -2,7 +2,7 @@
   "folder": "S875WFSob1trpcCF",
   "name": "NEX 40% - Presença Poderosa",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Intuitivo/Presen%C3%A7a%20Poderosa.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Intuitivo/Presen%C3%A7a%20Poderosa.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

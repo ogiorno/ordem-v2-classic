@@ -20,14 +20,6 @@
 
 ---
 
-## Sobre
-
-Este é um fork do sistema [ordemparanormal_fvtt](https://github.com/SouOWendel/ordemparanormal_fvtt), de Wendel Henrique (Mark57449). Ele mantém as fichas e as regras do original e acrescenta o que uma mesa costuma fazer à mão: tela de ataque, morte e ferimentos, subida de nível, perícias treinadas, afinidade, grimório de rituais, maldições, ameaças jogáveis e animações.
-
-A ideia central é **a ficha faz a conta e o Mestre decide**. O sistema aplica bônus, custos e condições sozinho, mas avisa o que depende de escolha ou de interpretação, em vez de resolver em silêncio.
-
-> Sistema **gratuito e sem fins comerciais**. Ordem Paranormal pertence a Rafael Lange (Cellbit) e à Jambô Editora; este projeto não é afiliado a eles e **não substitui os livros**. Veja o [aviso legal](#aviso-legal).
-
 ## Instalação
 
 1. No Foundry, abra **Sistemas → Instalar Sistema**.
@@ -37,14 +29,15 @@ A ideia central é **a ficha faz a conta e o Mestre decide**. O sistema aplica b
    https://github.com/ogiorno/ordem-v2-classic/releases/latest/download/system.json
    ```
 
-3. Clique em **Instalar** e crie um mundo com o sistema **Ordem Paranormal (v2 Classic)**.
+3. Clique em **Instalar**. Se solicitado, instale a dependência **Bar Brawl**.
+4. Em **Mundos de Jogo**, crie um mundo e selecione **Ordem Paranormal (v2 Classic)** como sistema.
 
 **Instalação manual:** baixe o `system.zip` na [última release](https://github.com/ogiorno/ordem-v2-classic/releases/latest) e extraia em `Data/systems/ordem-v2-classic`.
 
 | Requisito | Detalhe |
 | --- | --- |
-| Foundry VTT | v14 ou mais novo. Testado na 14.369. |
-| Módulo obrigatório | **Brawl Bar** (`barbrawl`), para a terceira barra do token (PV, SAN e PE). |
+| Foundry VTT | v14 ou mais novo. Testado na 14.371. |
+| Módulo obrigatório | **Bar Brawl** (`barbrawl`), para a terceira barra do token (PV, SAN e PE). |
 | Opcional | **Automated Animations** + **JB2A_DnD5e** (animações dos rituais). |
 
 > **`id` próprio.** Este fork usa o `id` `ordem-v2-classic`, diferente do sistema do Wendel (`ordem_v2_classic`). Os dois podem ficar instalados juntos, e instalar um não substitui o outro.
@@ -68,7 +61,15 @@ Mundos guardam o `id` do sistema, então um mundo criado com `ordem_v2_classic` 
 
 4. Inicie o mundo. As preferências de cada usuário no navegador (por exemplo, janelas do Grimório) voltam ao padrão.
 
-O script só troca o `id` nos dados do mundo e nos compêndios dele; não apaga nada.
+O script troca o `id` nos dados e compêndios do mundo e atualiza caminhos antigos de imagens quando há um arquivo correspondente no sistema; não apaga nada.
+
+## Sobre
+
+Este é um fork do sistema [ordemparanormal_fvtt](https://github.com/SouOWendel/ordemparanormal_fvtt), de Wendel Henrique (Mark57449). Ele mantém as fichas e as regras do original e acrescenta o que uma mesa costuma fazer à mão: tela de ataque, morte e ferimentos, subida de nível, perícias treinadas, afinidade, grimório de rituais, maldições, ameaças jogáveis e animações.
+
+A ideia central é **a ficha faz a conta e o Mestre decide**. O sistema aplica bônus, custos e condições sozinho, mas avisa o que depende de escolha ou de interpretação, em vez de resolver em silêncio.
+
+> Sistema **gratuito e sem fins comerciais**. Ordem Paranormal pertence a Rafael Lange (Cellbit) e à Jambô Editora; este projeto não é afiliado a eles e **não substitui os livros**. Veja o [aviso legal](#aviso-legal).
 
 ## O que este fork acrescenta
 
@@ -119,7 +120,7 @@ O script só troca o `id` nos dados do mundo e nos compêndios dele; não apaga 
 
 ## Para o Mestre: primeiros passos
 
-1. Crie o mundo e ative o módulo **Brawl Bar**.
+1. Crie o mundo e ative o módulo **Bar Brawl**.
 2. Em **Configurações do Jogo → Configurar Opções → Ordem Paranormal**, ajuste a opção *Teste de efeitos no início do turno* ao seu estilo de mesa.
 3. Cada jogador cria o agente. Origem e classe pedem as escolhas na hora, e o livro-caixa de perícias acompanha.
 4. Para ativar as animações de ritual, instale **Automated Animations** e **JB2A_DnD5e**.

@@ -2,7 +2,7 @@
   "name": "O Crime Compensa",
   "type": "ability",
   "_id": "t9z6xySQc088OJqi",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/o-crime-compensa.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/o-crime-compensa.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

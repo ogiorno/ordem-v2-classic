@@ -2,7 +2,7 @@
   "id": "ordem-v2-classic",
   "title": "Ordem Paranormal (v2 Classic)",
   "description": "Ordem Paranormal é um sistema e universo de investigação paranormal criado por Cellbit. Com base nisso, este é um sistema não-oficial para o FoundryVTT.",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371"
@@ -439,5 +439,5 @@
   "bugs": "https://github.com/ogiorno/ordem-v2-classic/issues",
   "license": "https://github.com/ogiorno/ordem-v2-classic/blob/main/LICENSE.txt",
   "manifest": "https://github.com/ogiorno/ordem-v2-classic/releases/latest/download/system.json",
-  "download": "https://github.com/ogiorno/ordem-v2-classic/releases/download/v2.1.0/system.zip"
+  "download": "https://github.com/ogiorno/ordem-v2-classic/releases/download/v2.1.1/system.zip"
 }

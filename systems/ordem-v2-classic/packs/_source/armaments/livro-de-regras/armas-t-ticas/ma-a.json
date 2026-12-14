@@ -1,7 +1,7 @@
 {
   "name": "Maça",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/maca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/maca.svg",
   "system": {
     "description": "<p>Bast&atilde;o com uma cabe&ccedil;a met&aacute;lica cheia de protuber&acirc;ncias.</p>",
     "weight": 1,

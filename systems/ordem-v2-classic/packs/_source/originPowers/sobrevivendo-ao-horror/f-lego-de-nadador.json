@@ -2,7 +2,7 @@
   "name": "Fôlego de Nadador",
   "type": "ability",
   "_id": "l6jfBr81jbkWNk3Y",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/folego-de-nadador.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/folego-de-nadador.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

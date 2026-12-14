@@ -1,7 +1,7 @@
 {
   "name": "Alimento Energético",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/alimento-energetico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/alimento-energetico.svg",
   "system": {
     "description": "<p>Existem diversos alimentos e suplementos de alta tecnologia capazes de recuperar as energias mentais de um agente. Você pode gastar uma ação padrão para consumir este item e recuperar 1d4 PE.</p>",
     "chatDescription": "",

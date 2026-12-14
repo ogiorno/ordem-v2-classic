@@ -1,7 +1,7 @@
 {
   "name": "Tiro Certeiro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tiro%20Certeiro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tiro%20Certeiro.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

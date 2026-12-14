@@ -2,7 +2,7 @@
   "name": "Proteção Leve",
   "type": "protection",
   "_id": "rKXFgARbu2Z5luyt",
-  "img": "systems/ordemparanormal/media/icons/protections/protecao-leve.svg",
+  "img": "systems/ordem-v2-classic/media/icons/protections/protecao-leve.svg",
   "system": {
     "description": "<p>Jaqueta de couro pesada ou um colete de kevlar. Essa prote&ccedil;&atilde;o &eacute; tipicamente usada por seguran&ccedil;as e policiais.</p>",
     "chatDescription": "",

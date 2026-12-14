@@ -1,7 +1,7 @@
 {
   "name": "Estalos Macabros",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/estalos-macabros.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/estalos-macabros.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -2,7 +2,7 @@
   "name": "O Inteligentão",
   "type": "ability",
   "_id": "6KTI88oGc6SEQotU",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/o-inteligentao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/o-inteligentao.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

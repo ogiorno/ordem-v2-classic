@@ -2,7 +2,7 @@
   "folder": "Xc74e7cWhr51tn6Q",
   "name": "NEX 10% - Saber Ampliado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Graduado/Saber%20Ampliado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Graduado/Saber%20Ampliado.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

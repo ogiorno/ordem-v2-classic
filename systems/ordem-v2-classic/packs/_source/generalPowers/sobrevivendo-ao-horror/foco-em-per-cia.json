@@ -1,7 +1,7 @@
 {
   "name": "Foco em Perícia",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/foco-em-pericia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/foco-em-pericia.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

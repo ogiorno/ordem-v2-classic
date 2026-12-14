@@ -1,7 +1,7 @@
 {
   "name": "Pistola",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/pistola.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/pistola.svg",
   "system": {
     "description": "<p>Uma arma de m&atilde;o comum entre policiais e militares por ser facilmente recarreg&aacute;vel.</p>",
     "weight": 1,

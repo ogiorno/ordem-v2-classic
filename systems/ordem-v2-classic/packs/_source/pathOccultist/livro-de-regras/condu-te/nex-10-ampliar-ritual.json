@@ -2,7 +2,7 @@
   "folder": "ht8EMXm53oYO1MK6",
   "name": "NEX 10% - Ampliar Ritual",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Condu%C3%ADte/Ampliar_Ritual.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Condu%C3%ADte/Ampliar_Ritual.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

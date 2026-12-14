@@ -1,7 +1,7 @@
 {
   "name": "Combustível",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/combustivel.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/combustivel.svg",
   "system": {
     "description": "<p>Usados em espingardas, esses cartuchos são carregados com esferas de chumbo. Um pacote de cartuchos dura uma cena.</p>",
     "weight": 1,

@@ -1,7 +1,7 @@
 {
   "name": "Corda",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/corda.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/corda.svg",
   "system": {
     "description": "<p>Um rolo com 10 metros de corda resistente. Possui diversas utilidades: pode ajudar a descer um buraco ou pr&eacute;dio (+5 em testes de Atletismo nessas situa&ccedil;&otilde;es), amarrar pessoas inconscientes etc.</p>",
     "weight": 1,

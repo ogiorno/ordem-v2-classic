@@ -1,7 +1,7 @@
 {
   "name": "Sem Tempo, Irmão",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/sem-tempo-irmao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/sem-tempo-irmao.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

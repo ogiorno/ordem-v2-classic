@@ -1,7 +1,7 @@
 {
   "name": "Pesquisador Científico",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/pesquisador-cientifico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/pesquisador-cientifico.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

@@ -2,7 +2,7 @@
   "name": "Motor de Busca",
   "type": "ability",
   "_id": "X2tCtbw2klFS4GHs",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/motor-de-busca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/motor-de-busca.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

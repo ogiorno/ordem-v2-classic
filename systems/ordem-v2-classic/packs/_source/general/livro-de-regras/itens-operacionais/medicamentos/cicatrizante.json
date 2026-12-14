@@ -1,7 +1,7 @@
 {
   "name": "Cicatrizante",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/cicatrizante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/cicatrizante.svg",
   "system": {
     "description": "<p>Um spray contendo um rem&eacute;dio com potente efeito cicatrizante.</p>\n<p>Voc&ecirc; pode gastar uma a&ccedil;&atilde;o padr&atilde;o e este item para curar 2d8+2 PV em voc&ecirc; ou em um ser adjacente.</p>",
     "chatDescription": "",

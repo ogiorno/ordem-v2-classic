@@ -1,7 +1,7 @@
 {
   "name": "Engolir o Choro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/engolir-o-choro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/engolir-o-choro.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

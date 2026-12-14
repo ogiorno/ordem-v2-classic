@@ -1,7 +1,7 @@
 {
   "name": "Sentido Premonitório",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/sentido-premonitorio.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/sentido-premonitorio.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

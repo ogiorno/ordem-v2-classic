@@ -1,7 +1,7 @@
 {
   "name": "Punhal",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/punhal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/punhal.svg",
   "system": {
     "description": "<p>Uma faca de lâmina longa e pontiaguda, usada por cultistas em seus rituais. É uma <em>arma ágil</em>.</p>",
     "weight": 1,

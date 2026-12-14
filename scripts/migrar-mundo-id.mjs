@@ -8,9 +8,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
+import { fileURLToPath } from "node:url";
 
 const OLD = "ordem_v2_classic";
 const NEW = "ordem-v2-classic";
+// Mundos derivados do sistema original também podem guardar imagens sob este
+// caminho, mesmo quando o id do sistema no mundo já era ordem_v2_classic.
+const LEGACY_ASSET_ROOT = "systems/ordemparanormal/";
+const NEW_ASSET_ROOT = `systems/${NEW}/`;
 const args = process.argv.slice(2);
 const WRITE = args.includes("--gravar");
 const worldDir = args.find((a) => !a.startsWith("--"));
@@ -46,7 +51,18 @@ if (WRITE) {
 	} catch { /* servidor desligado: tudo certo */ }
 }
 
-const count = (text) => text.split(OLD).length - 1;
+const systemDir = fileURLToPath(new URL(`../systems/${NEW}/`, import.meta.url));
+const legacyAssetPattern = /systems\/ordemparanormal\/[^"'\\\s<>]+/g;
+function mappedAsset(reference) {
+	let relative;
+	try { relative = decodeURIComponent(reference.slice(LEGACY_ASSET_ROOT.length).split(/[?#]/)[0]); }
+	catch { return reference; }
+	const candidate = path.resolve(systemDir, relative);
+	if (!candidate.startsWith(`${path.resolve(systemDir)}${path.sep}`) || !fs.existsSync(candidate)) return reference;
+	return NEW_ASSET_ROOT + reference.slice(LEGACY_ASSET_ROOT.length);
+}
+const count = (text) => text.split(OLD).length - 1 + [...text.matchAll(legacyAssetPattern)].filter(([asset]) => mappedAsset(asset) !== asset).length;
+const replaceReferences = (text) => text.replaceAll(OLD, NEW).replace(legacyAssetPattern, mappedAsset);
 const dbDirs = [];
 for (const group of ["data", "packs"]) {
 	const base = path.join(world, group);
@@ -69,12 +85,12 @@ for (const dir of dbDirs) {
 	const batch = [];
 	for await (const [key, value] of db.iterator()) {
 		entries++;
-		if (key.includes(OLD)) throw new Error(`chave com o id antigo em ${dir}: ${key}`);
+		if (count(key)) throw new Error(`chave com referência antiga em ${dir}: ${key}`);
 		const n = count(value);
 		if (!n) continue;
 		changed++;
 		occ += n;
-		const next = value.replaceAll(OLD, NEW);
+		const next = replaceReferences(value);
 		JSON.parse(next); // continua sendo JSON válido
 		if (WRITE) batch.push({ type: "put", key, value: next });
 	}
@@ -113,7 +129,7 @@ for (const file of looseJson) {
 	looseFiles++;
 	looseOcc += n;
 	if (WRITE) {
-		const next = text.replaceAll(OLD, NEW);
+		const next = replaceReferences(text);
 		JSON.parse(next);
 		fs.writeFileSync(file, next);
 	}
@@ -121,6 +137,6 @@ for (const file of looseJson) {
 
 console.log(`Mundo: ${worldJson.title} (${worldJson.id}), sistema atual no world.json: ${worldJson.system}`);
 console.log(summary.join("\n"));
-console.log(`\nBancos: ${totalChanged} entradas com o id antigo, ${totalOcc} ocorrências.`);
+console.log(`\nBancos: ${totalChanged} entradas com referências antigas, ${totalOcc} ocorrências.`);
 console.log(`Arquivos .json soltos (incl. world.json): ${looseFiles} arquivos, ${looseOcc} ocorrências.`);
 console.log(WRITE ? "\nGRAVADO. Inicie o mundo pelo Foundry com o sistema novo instalado (ordem-v2-classic)." : "\nSIMULAÇÃO: nada foi gravado. Rode com --gravar para aplicar.");

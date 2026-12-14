@@ -1,7 +1,7 @@
 {
   "name": "Foguetes",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/foguetes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/foguetes.svg",
   "system": {
     "description": "<p>Disparado por bazucas. Ao contrário de outras munições, cada foguete dura um único disparo, não uma cena. Para fazer vários ataques, você precisará carregar vários foguetes</p>",
     "weight": 1,

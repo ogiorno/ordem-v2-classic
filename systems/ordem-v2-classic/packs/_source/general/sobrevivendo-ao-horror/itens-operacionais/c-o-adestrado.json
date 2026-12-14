@@ -1,7 +1,7 @@
 {
   "name": "Cão Adestrado",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/cao-adestrado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/cao-adestrado.svg",
   "system": {
     "description": "<p>Um cachorro pode ser um parceiro (e amigo!) valioso para um agente. Um personagem treinado em Adestramento pode usar um cão adestrado como um aliado.</p><p>Novo aliado: cão adestrado. Um cão corajoso, grande — como um pastor alemão, dobermann, fila brasileiro ou caramelo — e treinado para ajudar em investigação e combate. Veja as regras de aliados em OPRPG, p. 171.</p><p>Bônus. Você recebe +2 em Investigação e Percepção.</p><p>Ladrar e Morder. Você pode gastar 1 PE para fazer o cão assumir uma postura defensiva ao seu redor. Você recebe +2 na Defesa por 1 rodada.</p>",
     "chatDescription": "",

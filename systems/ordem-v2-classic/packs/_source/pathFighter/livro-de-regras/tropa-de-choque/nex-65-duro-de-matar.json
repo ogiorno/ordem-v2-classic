@@ -2,7 +2,7 @@
   "folder": "Zt0892Z29qDSodHi",
   "name": "NEX 65% - Duro de Matar",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Duro%20de%20Matar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tropa%20de%20Choque/Duro%20de%20Matar.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

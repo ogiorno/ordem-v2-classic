@@ -2,7 +2,7 @@
   "name": "Projétil de Lodo, curto",
   "type": "generalEquipment",
   "_id": "R1cKl8bXu61TUm76",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/balas-curtas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/balas-curtas.svg",
   "system": {
     "using": {
       "state": true,

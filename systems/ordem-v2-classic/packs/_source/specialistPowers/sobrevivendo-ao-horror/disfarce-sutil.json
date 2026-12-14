@@ -1,7 +1,7 @@
 {
   "name": "Disfarce Sutil",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/disfarce-sutil.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/disfarce-sutil.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

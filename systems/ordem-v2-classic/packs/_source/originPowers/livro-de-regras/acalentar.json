@@ -2,7 +2,7 @@
   "name": "Acalentar",
   "type": "ability",
   "_id": "s5JhG3QftMTxFFVF",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/Acalentar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/Acalentar.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

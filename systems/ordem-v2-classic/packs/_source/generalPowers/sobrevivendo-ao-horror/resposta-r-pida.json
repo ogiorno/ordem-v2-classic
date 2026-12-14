@@ -1,7 +1,7 @@
 {
   "name": "Resposta Rápida",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/resposta-rapida.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/resposta-rapida.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

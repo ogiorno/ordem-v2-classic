@@ -2,7 +2,7 @@
   "name": "Cicatrizes Psicológicas",
   "type": "ability",
   "_id": "AP4oD0E74pr20Aqb",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/cicatrizes-psicologicas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/cicatrizes-psicologicas.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

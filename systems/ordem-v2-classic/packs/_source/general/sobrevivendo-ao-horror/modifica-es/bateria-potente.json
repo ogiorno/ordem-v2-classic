@@ -2,7 +2,7 @@
   "name": "Bateria Potente",
   "type": "generalEquipment",
   "_id": "UUK5yDLTyPCKKpE2",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/kit-de-pericia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/kit-de-pericia.svg",
   "system": {
     "using": {
       "state": true,

@@ -1,7 +1,7 @@
 {
   "name": "NEX 40% - Fabricação Própria",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Muambeiro/muambeiro-40.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Muambeiro/muambeiro-40.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

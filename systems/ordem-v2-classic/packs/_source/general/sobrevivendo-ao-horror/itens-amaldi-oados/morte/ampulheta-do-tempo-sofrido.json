@@ -2,7 +2,7 @@
   "name": "Ampulheta do Tempo Sofrido",
   "type": "generalEquipment",
   "_id": "xc7k1za5qZK3QnqS",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-morte.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-morte.svg",
   "system": {
     "using": {
       "state": true,

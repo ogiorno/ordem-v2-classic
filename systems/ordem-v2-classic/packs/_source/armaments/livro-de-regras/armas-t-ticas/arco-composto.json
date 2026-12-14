@@ -1,7 +1,7 @@
 {
   "name": "Arco composto",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/arco-composto.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/arco-composto.svg",
   "system": {
     "description": "<p>Este arco moderno usa materiais de alta tens&atilde;o e um sistema de roldanas para gerar mais press&atilde;o. Ao contr&aacute;rio de outras armas de disparo, permite que voc&ecirc; aplique seu valor de For&ccedil;a &agrave;s rolagens de dano.</p>",
     "weight": 2,

@@ -2,7 +2,7 @@
   "name": "Para Bellum",
   "type": "ability",
   "_id": "NiYXA1QZO5Z0D59k",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/para-bellum.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/para-bellum.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

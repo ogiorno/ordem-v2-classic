@@ -2,7 +2,7 @@
   "name": "Durão",
   "type": "path",
   "_id": "1SozVcKBZa0cJIEM",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/durao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/durao.svg",
   "system": {
     "id": 0,
     "description": "<p>Você é um indivíduo resistente, que consegue defender a si mesmo ou aos outros em situações de perigo. Pode ser um atleta, segurança, trabalhador da construção civil etc.</p>",

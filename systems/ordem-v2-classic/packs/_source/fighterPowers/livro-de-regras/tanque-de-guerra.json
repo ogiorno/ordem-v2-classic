@@ -1,7 +1,7 @@
 {
   "name": "Tanque de Guerra",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tanque%20de%20Guerra.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tanque%20de%20Guerra.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

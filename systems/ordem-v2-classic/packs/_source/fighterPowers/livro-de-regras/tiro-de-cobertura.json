@@ -1,7 +1,7 @@
 {
   "name": "Tiro de Cobertura",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Tiro%20de%20Cobertura.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Tiro%20de%20Cobertura.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

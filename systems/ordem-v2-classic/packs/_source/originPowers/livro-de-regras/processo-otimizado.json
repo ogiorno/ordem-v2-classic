@@ -2,7 +2,7 @@
   "name": "Processo Otimizado",
   "type": "ability",
   "_id": "WoP8bNqr71i9oAiG",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/processo-otimizado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/processo-otimizado.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

@@ -1,7 +1,7 @@
 {
   "name": "Campo Protetor",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/energy/campo-protetor.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/energy/campo-protetor.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

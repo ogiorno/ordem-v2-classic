@@ -2,7 +2,7 @@
   "name": "Instantâneo Mortal",
   "type": "generalEquipment",
   "_id": "BIFNfHvZR6s8b9UX",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-morte.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-morte.svg",
   "system": {
     "using": {
       "state": true,

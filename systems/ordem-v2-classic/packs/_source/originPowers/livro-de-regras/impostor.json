@@ -2,7 +2,7 @@
   "name": "Impostor",
   "type": "ability",
   "_id": "Tibla72MTI6I4kZG",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/Impostor.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/Impostor.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

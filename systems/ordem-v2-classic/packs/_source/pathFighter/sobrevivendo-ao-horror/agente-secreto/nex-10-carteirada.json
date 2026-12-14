@@ -2,7 +2,7 @@
   "folder": "AEQiidc9LGTECU7t",
   "name": "NEX 10% - Carteirada",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-10.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Agente%20Secreto/agente-secreto-10.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

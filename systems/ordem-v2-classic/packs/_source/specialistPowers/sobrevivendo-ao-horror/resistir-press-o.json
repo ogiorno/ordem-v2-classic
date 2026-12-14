@@ -1,7 +1,7 @@
 {
   "name": "Resistir à Pressão",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/resistir-a-pressao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/resistir-a-pressao.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

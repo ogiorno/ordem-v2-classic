@@ -2,7 +2,7 @@
   "folder": "ht8EMXm53oYO1MK6",
   "name": "NEX 40% - Acelerar Ritual",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Condu%C3%ADte/Acelerar_Ritual.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Condu%C3%ADte/Acelerar_Ritual.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

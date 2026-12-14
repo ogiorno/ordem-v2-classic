@@ -1,7 +1,7 @@
 {
   "name": "Absorver Conhecimento",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/knowledge/absorver-conhecimento.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/knowledge/absorver-conhecimento.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

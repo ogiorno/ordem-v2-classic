@@ -3,7 +3,7 @@
   "name": "NEX 99% - Selo Supremo",
   "type": "ability",
   "_id": "xapREQNEjErX2prb",
-  "img": "systems/ordemparanormal/media/icons/paths/criptologista-do-oculto.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/criptologista-do-oculto.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

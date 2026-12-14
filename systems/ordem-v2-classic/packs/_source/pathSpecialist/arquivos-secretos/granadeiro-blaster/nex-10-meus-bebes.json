@@ -3,7 +3,7 @@
   "name": "NEX 10% - Meus Bebês",
   "type": "ability",
   "_id": "FoVrIUWXvTMm4vcL",
-  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "img": "systems/ordem-v2-classic/media/icons/paths/granadeiro-blaster.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

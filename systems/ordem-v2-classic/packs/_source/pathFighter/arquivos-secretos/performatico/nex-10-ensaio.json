@@ -3,7 +3,7 @@
   "name": "NEX 10% - Ensaio",
   "type": "ability",
   "_id": "DA0d82sUjxsGE8ep",
-  "img": "systems/ordemparanormal/media/icons/paths/perfomatico.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/perfomatico.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

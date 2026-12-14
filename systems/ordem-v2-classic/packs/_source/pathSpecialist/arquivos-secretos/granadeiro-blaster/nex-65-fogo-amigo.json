@@ -3,7 +3,7 @@
   "name": "NEX 65% - Fogo Amigo",
   "type": "ability",
   "_id": "8oroJttuJKvKt8tW",
-  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "img": "systems/ordem-v2-classic/media/icons/paths/granadeiro-blaster.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

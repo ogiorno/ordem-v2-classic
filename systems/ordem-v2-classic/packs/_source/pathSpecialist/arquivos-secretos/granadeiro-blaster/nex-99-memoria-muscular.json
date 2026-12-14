@@ -3,7 +3,7 @@
   "name": "NEX 99% - Memória Muscular",
   "type": "ability",
   "_id": "o3EEbm4ZRcn8NuQj",
-  "img": "systems/ordemparanormal/media/icons/paths/granadeiro-blaster.svg",
+  "img": "systems/ordem-v2-classic/media/icons/paths/granadeiro-blaster.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

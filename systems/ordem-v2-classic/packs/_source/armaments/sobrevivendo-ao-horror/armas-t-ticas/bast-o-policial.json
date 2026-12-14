@@ -1,7 +1,7 @@
 {
   "name": "Bastão Policial",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/bastao-policial.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/bastao-policial.svg",
   "system": {
     "description": "<p>Essencialmente um bastão com uma guarda lateral, esta é a arma branca de uso padrão da maioria das forças policiais. Além de desferir golpes contundentes, pode ser usada para aparar ataques; quando usa a ação especial esquiva com um bastão policial, o bônus que você recebe na Defesa aumenta em +1. Um bastão policial é uma arma ágil.</p>",
     "chatDescription": "",

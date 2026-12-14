@@ -3,7 +3,7 @@
   "name": "NEX 10% - Identificação Macabra",
   "type": "ability",
   "_id": "Zznv0ugd4utvFE43",
-  "img": "systems/ordemparanormal/media/icons/paths/maledictologo.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/maledictologo.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

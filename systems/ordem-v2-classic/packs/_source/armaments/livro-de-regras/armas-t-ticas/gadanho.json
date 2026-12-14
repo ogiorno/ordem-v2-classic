@@ -1,7 +1,7 @@
 {
   "name": "Gadanho",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/gadanho.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/gadanho.svg",
   "system": {
     "description": "<p>Uma ferramenta agrícola, o gadanho é uma versão maior da foice, para uso com as duas mãos. Foi criada para ceifar cereais, mas também pode ceifar vidas.</p>",
     "weight": 2,

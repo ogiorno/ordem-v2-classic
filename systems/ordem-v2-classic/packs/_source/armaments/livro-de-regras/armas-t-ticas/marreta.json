@@ -1,7 +1,7 @@
 {
   "name": "Marreta",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/marreta.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/marreta.svg",
   "system": {
     "description": "<p>Normalmente usada para demolir paredes, também pode ser usada para demolir pessoas. Use estas estatísticas para outras ferramentas de construção civil, como picaretas.</p>",
     "weight": 2,

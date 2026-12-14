@@ -1,7 +1,7 @@
 {
   "name": "Guiado pelo Paranormal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Guiado%20pelo%20Paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Guiado%20pelo%20Paranormal.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

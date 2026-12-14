@@ -2,7 +2,7 @@
   "folder": "hWIJSF5wxtKlXPON",
   "name": "NEX 65% - Força Opressora",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Guerreiro/For%C3%A7a%20Opressora.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Guerreiro/For%C3%A7a%20Opressora.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

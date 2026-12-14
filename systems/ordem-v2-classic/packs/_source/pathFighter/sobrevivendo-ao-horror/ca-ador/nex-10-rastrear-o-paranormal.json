@@ -2,7 +2,7 @@
   "folder": "0BInFPs2RhJWr4fh",
   "name": "NEX 10% - Rastrear o Paranormal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Cacador/cacador-10.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Cacador/cacador-10.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -2,7 +2,7 @@
   "name": "Repositório do Fracasso",
   "type": "generalEquipment",
   "_id": "0RLeu3KwqOwMUFC0",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-conhecimento.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-conhecimento.svg",
   "system": {
     "using": {
       "state": true,

@@ -1,7 +1,7 @@
 {
   "name": "Anatomia Insana",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/blood/anatomia-insana.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/blood/anatomia-insana.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

@@ -2,7 +2,7 @@
   "folder": "Fa9a35aqB8oqkXbE",
   "name": "NEX 99% - Truque de Mestre",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Negociador/Truque%20de%20Mestre.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Negociador/Truque%20de%20Mestre.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -2,7 +2,7 @@
   "name": "Acostumado ao Extremo",
   "type": "ability",
   "_id": "zkGKxMLE3g6wAKlI",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/acostumado-ao-extremo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/acostumado-ao-extremo.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

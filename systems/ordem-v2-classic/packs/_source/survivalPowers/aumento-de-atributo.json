@@ -2,7 +2,7 @@
   "name": "Aumento de Atributo",
   "type": "ability",
   "_id": "W7IoptBarlDdoG0b",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/empenho.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/empenho.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

@@ -1,7 +1,7 @@
 {
   "name": "Mochila Militar",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/mochila-militar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/mochila-militar.svg",
   "system": {
     "description": "<p>Uma mochila leve e de alta qualidade. Ela n&atilde;o usa nenhum espa&ccedil;o e aumenta sua capacidade de carga em 2 espa&ccedil;os.</p>",
     "chatDescription": "",
@@ -42,7 +42,7 @@
         "createdTime": 1785642725685,
         "modifiedTime": 1785642725685
       },
-      "img": "systems/ordemparanormal/media/icons/equipments/operational/mochila-militar.svg",
+      "img": "systems/ordem-v2-classic/media/icons/equipments/operational/mochila-militar.svg",
       "type": "base",
       "system": {
         "changes": [

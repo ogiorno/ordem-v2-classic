@@ -1,7 +1,7 @@
 {
   "name": "Reflexos Defensivos",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Reflexos%20Defensivos.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Reflexos%20Defensivos.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

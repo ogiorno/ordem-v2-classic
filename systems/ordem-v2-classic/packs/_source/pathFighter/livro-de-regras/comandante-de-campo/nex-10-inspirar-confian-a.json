@@ -2,7 +2,7 @@
   "folder": "nJ5eT2znSgOuCBxV",
   "name": "NEX 10% - Inspirar Confiança",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Inspirar%20Confian%C3%A7a.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Comandante%20de%20Campo/Inspirar%20Confian%C3%A7a.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -2,7 +2,7 @@
   "folder": "jVl0pE3ZaH3Ckufp",
   "name": "NEX 10% - Paramédico",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/M%C3%A9dico%20de%20Campo/Param%C3%A9dico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/M%C3%A9dico%20de%20Campo/Param%C3%A9dico.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

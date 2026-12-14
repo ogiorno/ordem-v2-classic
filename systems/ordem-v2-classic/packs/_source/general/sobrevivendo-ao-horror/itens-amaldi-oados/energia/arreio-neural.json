@@ -2,7 +2,7 @@
   "name": "Arreio Neural",
   "type": "generalEquipment",
   "_id": "m8rjDGuEGcE6OsDc",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/amarras-de-energia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/amarras-de-energia.svg",
   "system": {
     "using": {
       "state": true,

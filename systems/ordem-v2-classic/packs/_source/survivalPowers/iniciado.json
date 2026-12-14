@@ -2,7 +2,7 @@
   "name": "Estágio 4 - Iniciado",
   "type": "ability",
   "_id": "xW6IJ8kzVp4QO2MN",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/iniciado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/iniciado.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

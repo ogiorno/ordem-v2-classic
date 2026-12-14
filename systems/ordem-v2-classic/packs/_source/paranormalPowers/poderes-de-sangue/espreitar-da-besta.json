@@ -1,7 +1,7 @@
 {
   "name": "Espreitar da Besta",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/blood/espreitar-da-besta.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/blood/espreitar-da-besta.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

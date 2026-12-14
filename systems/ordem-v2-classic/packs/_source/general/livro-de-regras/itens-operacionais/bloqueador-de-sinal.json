@@ -1,7 +1,7 @@
 {
   "name": "Bloqueador de Sinal",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/bloqueador-de-sinais.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/bloqueador-de-sinais.svg",
   "system": {
     "description": "<p>Este dispositivo compacto emite ondas que &ldquo;poluem&rdquo; a frequ&ecirc;ncia de r&aacute;dio usada por celulares, impedindo que qualquer aparelho desse tipo em alcance m&eacute;dio se conecte</p>",
     "chatDescription": "",

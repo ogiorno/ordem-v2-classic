@@ -2,7 +2,7 @@
   "name": "Companheiro Animal",
   "type": "ability",
   "_id": "LByL21BMlF42UeQo",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/companheiro-animal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/companheiro-animal.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

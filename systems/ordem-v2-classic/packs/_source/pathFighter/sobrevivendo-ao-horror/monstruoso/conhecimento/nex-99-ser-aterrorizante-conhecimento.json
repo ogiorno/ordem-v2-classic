@@ -1,7 +1,7 @@
 {
   "name": "NEX 99% - Ser Aterrorizante (Conhecimento)",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Monstruoso/monstruoso-conhecimento-99.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Monstruoso/monstruoso-conhecimento-99.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

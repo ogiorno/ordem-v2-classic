@@ -1,7 +1,7 @@
 {
   "name": "Perito em Explosivos",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Perito%20em%20Explosivos.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Perito%20em%20Explosivos.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -1,7 +1,7 @@
 {
   "name": "Improvisar Componentes",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Improvisar%20Componentes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Improvisar%20Componentes.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

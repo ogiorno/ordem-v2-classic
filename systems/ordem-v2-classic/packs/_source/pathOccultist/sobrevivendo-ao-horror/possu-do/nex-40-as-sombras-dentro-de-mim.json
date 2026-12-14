@@ -2,7 +2,7 @@
   "folder": "uIhZEFesJyaSYIJU",
   "name": "NEX 40% - As Sombras Dentro de Mim",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Possuido/possuido-40.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Possuido/possuido-40.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

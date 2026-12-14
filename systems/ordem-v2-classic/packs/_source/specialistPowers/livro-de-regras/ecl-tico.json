@@ -1,7 +1,7 @@
 {
   "name": "Eclético",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Ecl%C3%A9tico.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Ecl%C3%A9tico.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

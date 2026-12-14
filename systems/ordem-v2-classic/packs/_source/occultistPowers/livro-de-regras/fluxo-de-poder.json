@@ -1,7 +1,7 @@
 {
   "name": "Fluxo de Poder",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Fluxo%20de%20Poder.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Fluxo%20de%20Poder.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

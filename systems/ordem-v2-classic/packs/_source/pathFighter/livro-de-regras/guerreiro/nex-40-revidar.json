@@ -2,7 +2,7 @@
   "folder": "hWIJSF5wxtKlXPON",
   "name": "NEX 40% - Revidar",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Guerreiro/Revidar.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Guerreiro/Revidar.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

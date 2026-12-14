@@ -2,7 +2,7 @@
   "name": "Mapa Celeste",
   "type": "ability",
   "_id": "8hIzsnNcvkWL7MXM",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/mapa-celeste.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/mapa-celeste.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

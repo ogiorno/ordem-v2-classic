@@ -1,7 +1,7 @@
 {
   "name": "Machadinha",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/machadinha.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/machadinha.svg",
   "system": {
     "description": "<p>Ferramenta útil para cortar madeira, muito comum em fazendas e canteiros de obras. Pode ser arremessada.</p>",
     "weight": 1,

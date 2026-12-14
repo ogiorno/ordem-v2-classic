@@ -1,7 +1,7 @@
 {
   "name": "Perito",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Perito.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Perito.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -1,7 +1,7 @@
 {
   "name": "Caminho para Forca",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/caminho-para-forca.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/caminho-para-forca.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

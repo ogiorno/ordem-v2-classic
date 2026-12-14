@@ -1,7 +1,7 @@
 {
   "name": "Causalidade Fortuita",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/energy/causalidade-fortuita.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/energy/causalidade-fortuita.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

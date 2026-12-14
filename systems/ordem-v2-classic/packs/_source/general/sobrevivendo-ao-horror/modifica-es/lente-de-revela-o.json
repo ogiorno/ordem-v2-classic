@@ -2,7 +2,7 @@
   "name": "Lente de Revelação",
   "type": "generalEquipment",
   "_id": "p6ugQ1CyYMVsCrG5",
-  "img": "systems/ordemparanormal/media/icons/equipments/accessories/kit-de-pericia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/accessories/kit-de-pericia.svg",
   "system": {
     "using": {
       "state": true,

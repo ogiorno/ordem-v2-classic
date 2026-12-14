@@ -3,7 +3,7 @@
   "name": "NEX 99% - Ritmo Contagiante",
   "type": "ability",
   "_id": "OguyclV3h9axFcq4",
-  "img": "systems/ordemparanormal/media/icons/paths/perfomatico.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/perfomatico.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

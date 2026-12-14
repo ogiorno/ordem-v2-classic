@@ -1,7 +1,7 @@
 {
   "name": "Potencial Reaproveitado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/death/potencial-reaproveitado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/death/potencial-reaproveitado.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

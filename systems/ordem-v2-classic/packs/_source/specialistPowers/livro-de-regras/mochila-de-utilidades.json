@@ -1,7 +1,7 @@
 {
   "name": "Mochila de Utilidades",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Mochila%20de%20Utilidades.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Mochila%20de%20Utilidades.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

@@ -1,7 +1,7 @@
 {
   "name": "Manipular Entropia",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/paranormal/energy/manipular-entropia.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/paranormal/energy/manipular-entropia.svg",
   "system": {
     "id": 0,
     "abilityType": "paranormal",

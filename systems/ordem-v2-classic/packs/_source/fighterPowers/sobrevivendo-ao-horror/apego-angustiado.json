@@ -1,7 +1,7 @@
 {
   "name": "Apego Angustiado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/apego-angustiado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/apego-angustiado.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

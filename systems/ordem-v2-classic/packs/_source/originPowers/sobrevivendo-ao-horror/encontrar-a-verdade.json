@@ -2,7 +2,7 @@
   "name": "Encontrar a Verdade",
   "type": "ability",
   "_id": "qGZtXY0v8u3pxbyc",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/encontrar-a-verdade.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/encontrar-a-verdade.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

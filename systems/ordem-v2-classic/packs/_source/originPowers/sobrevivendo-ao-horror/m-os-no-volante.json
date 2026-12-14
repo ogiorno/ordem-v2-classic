@@ -2,7 +2,7 @@
   "name": "Mãos no Volante",
   "type": "ability",
   "_id": "p1Yn6HMX3hGb8C4B",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/maos-no-volante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/maos-no-volante.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

@@ -2,7 +2,7 @@
   "folder": "S875WFSob1trpcCF",
   "name": "NEX 99% - Presença do Medo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Intuitivo/Presen%C3%A7a%20do%20Medo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Intuitivo/Presen%C3%A7a%20do%20Medo.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

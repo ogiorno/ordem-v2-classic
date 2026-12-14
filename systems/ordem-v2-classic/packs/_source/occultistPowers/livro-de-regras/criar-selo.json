@@ -1,7 +1,7 @@
 {
   "name": "Criar Selo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Criar%20Selo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Criar%20Selo.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

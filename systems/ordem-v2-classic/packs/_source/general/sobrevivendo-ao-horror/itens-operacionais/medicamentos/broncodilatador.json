@@ -1,7 +1,7 @@
 {
   "name": "Broncodilatador",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/operational/medicine/medicamentos.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/operational/medicine/medicamentos.svg",
   "system": {
     "description": "<p>Auxilia na respiração. Fornece +5 em testes para evitar as condições asfixiado ou fatigado feitos até o fim do dia.</p><p>Medicamentos. Além de cicatrizantes, existem outros medicamentos que podem ajudar os agentes. Você pode gastar uma ação padrão e o medicamento para aplicar seus efeitos em você ou em um ser adjacente.</p>",
     "chatDescription": "",

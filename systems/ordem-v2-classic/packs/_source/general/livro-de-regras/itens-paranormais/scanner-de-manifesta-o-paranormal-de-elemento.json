@@ -2,7 +2,7 @@
   "folder": "F7deDDQkexbVRYSO",
   "name": "Scanner de Manifestação Paranormal de (elemento)",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/scanner-de-manifestacao-paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/scanner-de-manifestacao-paranormal.svg",
   "system": {
     "description": "<p>Este item é composto por um dispositivo conectado a pequenos objetos amaldiçoados de uma entidade específica e adornado com uma série de sigilos. Ativar o scanner é uma ação padrão. Quando ativado, o scanner consome 1 PE por rodada do usuário, que sempre sabe a direção de todas as manifestações paranormais ativas (rituais, criaturas, itens amaldiçoados etc.) do elemento escolhido em alcance longo. Se o elemento principal de uma criatura for outro, mas ela tiver como complemento o elemento escolhido do scanner, também será detectada.</p>",
     "chatDescription": "",

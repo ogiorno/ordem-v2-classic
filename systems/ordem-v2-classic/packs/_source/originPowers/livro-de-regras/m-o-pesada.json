@@ -2,7 +2,7 @@
   "name": "Mão Pesada",
   "type": "ability",
   "_id": "rT9blKbBOqbeZmct",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/mao-pesada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/mao-pesada.svg",
   "system": {
     "id": 0,
     "abilityType": "origin",

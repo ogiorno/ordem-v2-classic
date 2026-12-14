@@ -1,7 +1,7 @@
 {
   "name": "Valentão",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Valentao.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Valentao.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

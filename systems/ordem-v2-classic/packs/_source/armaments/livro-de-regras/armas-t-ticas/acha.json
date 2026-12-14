@@ -1,7 +1,7 @@
 {
   "name": "Acha",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/acha.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/acha.svg",
   "system": {
     "description": "<p>Um machado grande e pesado, usado no corte de &aacute;rvores largas.</p>",
     "weight": 2,

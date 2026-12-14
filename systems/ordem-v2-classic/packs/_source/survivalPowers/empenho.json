@@ -2,7 +2,7 @@
   "name": "Empenho",
   "type": "ability",
   "_id": "EU24cq2csWa0ryEj",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/empenho.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/empenho.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

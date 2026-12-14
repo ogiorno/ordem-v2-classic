@@ -1,7 +1,7 @@
 {
   "name": "Camuflar Ocultismo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Camuflar%20Ocultismo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Camuflar%20Ocultismo.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

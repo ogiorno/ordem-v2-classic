@@ -2,7 +2,7 @@
   "folder": "FzdhLviTEbC02Uyi",
   "name": "NEX 40% - Remendão",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/T%C3%A9cnico/Remend%C3%A3o.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/T%C3%A9cnico/Remend%C3%A3o.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -1,7 +1,7 @@
 {
   "name": "Pen Drive Selado",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/pendrive-selado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/pendrive-selado.svg",
   "system": {
     "description": "<p>Este dispositivo está gravado com sigilos dourados de Conhecimento. Graças à proteção desses sigilos, o pen drive não pode ser invadido ou afetado por rituais, seres e efeitos de Energia. Isso mantém seus arquivos protegidos, e permite que ele seja usado para invadir outros dispositivos sem ser contaminado pela entidade. Existem outros modelos de dispositivos selados, como HDs externos e celulares.</p>",
     "chatDescription": "",

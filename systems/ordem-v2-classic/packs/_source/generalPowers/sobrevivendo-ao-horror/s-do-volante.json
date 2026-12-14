@@ -1,7 +1,7 @@
 {
   "name": "Ás do Volante",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/as-do-volante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/as-do-volante.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

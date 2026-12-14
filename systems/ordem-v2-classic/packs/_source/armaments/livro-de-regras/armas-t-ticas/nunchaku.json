@@ -1,7 +1,7 @@
 {
   "name": "Nunchaku",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/nunchaku.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/nunchaku.svg",
   "system": {
     "description": "<p>Dois bastões curtos de madeira ligados por uma corrente. É uma <em>arma ágil</em>.</p>",
     "weight": 1,

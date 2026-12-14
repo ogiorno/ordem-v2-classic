@@ -2,7 +2,7 @@
   "folder": "6yPboMVupPb1bBBL",
   "name": "NEX 99% - Lâmina do Medo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/L%C3%A2mina%20do%20Medo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/L%C3%A2mina%20Paranormal/L%C3%A2mina%20do%20Medo.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

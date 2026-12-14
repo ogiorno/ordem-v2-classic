@@ -1,7 +1,7 @@
 {
   "name": "Tenacidade",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/Tenacidade.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/Tenacidade.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

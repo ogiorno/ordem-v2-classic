@@ -1,7 +1,7 @@
 {
   "name": "Pensamento Ágil",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Pensamento%20%C3%81gil.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Pensamento%20%C3%81gil.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

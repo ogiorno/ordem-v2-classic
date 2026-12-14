@@ -2,7 +2,7 @@
   "folder": "Xc74e7cWhr51tn6Q",
   "name": "NEX 65% - Rituais Eficientes",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Graduado/Rituais%20Eficientes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Graduado/Rituais%20Eficientes.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

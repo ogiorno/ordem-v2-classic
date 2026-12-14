@@ -1,7 +1,7 @@
 {
   "name": "Interrogador",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/general/Interrogador.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/general/Interrogador.svg",
   "system": {
     "id": 0,
     "abilityType": "general",

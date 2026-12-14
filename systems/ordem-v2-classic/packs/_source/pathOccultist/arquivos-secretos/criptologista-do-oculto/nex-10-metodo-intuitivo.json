@@ -3,7 +3,7 @@
   "name": "NEX 10% - Método Intuitivo",
   "type": "ability",
   "_id": "bEFKBePaQvQvWca6",
-  "img": "systems/ordemparanormal/media/icons/paths/criptologista-do-oculto.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/criptologista-do-oculto.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

@@ -1,7 +1,7 @@
 {
   "name": "NEX 40% - Estudar Fraquezas",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Cacador/cacador-40.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Cacador/cacador-40.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

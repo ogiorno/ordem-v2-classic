@@ -1,7 +1,7 @@
 {
   "name": "Flechas",
   "type": "generalEquipment",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/flechas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/flechas.svg",
   "system": {
     "description": "<p>Usadas em arcos e bestas, flechas podem ser reaproveitadas após cada combate. Por isso, um pacote de flechas dura uma missão inteira.</p>",
     "weight": 1,

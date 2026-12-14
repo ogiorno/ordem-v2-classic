@@ -2,7 +2,7 @@
   "name": "Estágio 2 - Esperto",
   "type": "ability",
   "_id": "oLSymQN1wrnEbcyp",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/survivor/esperto.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/survivor/esperto.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

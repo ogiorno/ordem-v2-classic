@@ -1,7 +1,7 @@
 {
   "name": "NEX 65% - Laboratório de Campo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/Muambeiro/muambeiro-65.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/Muambeiro/muambeiro-65.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

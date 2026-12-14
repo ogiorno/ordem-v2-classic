@@ -2,7 +2,7 @@
   "folder": "ht8EMXm53oYO1MK6",
   "name": "NEX 99% - Canalizar o Medo",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Condu%C3%ADte/Canalizar_o_Medo.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Condu%C3%ADte/Canalizar_o_Medo.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

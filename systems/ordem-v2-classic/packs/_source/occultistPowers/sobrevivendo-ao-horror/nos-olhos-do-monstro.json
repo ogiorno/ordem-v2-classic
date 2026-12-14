@@ -1,7 +1,7 @@
 {
   "name": "Nos Olhos do Monstro",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/nos-olhos-do-monstro.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/nos-olhos-do-monstro.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

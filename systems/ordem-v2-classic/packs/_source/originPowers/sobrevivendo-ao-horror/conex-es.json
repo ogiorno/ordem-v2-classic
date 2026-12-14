@@ -2,7 +2,7 @@
   "name": "Conexões",
   "type": "ability",
   "_id": "l4XFZ4dml86viMZU",
-  "img": "systems/ordemparanormal/media/icons/abilities/origin/conexoes.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/origin/conexoes.svg",
   "system": {
     "id": 0,
     "chatDescription": "",

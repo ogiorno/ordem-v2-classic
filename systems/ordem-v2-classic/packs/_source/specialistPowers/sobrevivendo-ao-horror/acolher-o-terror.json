@@ -1,7 +1,7 @@
 {
   "name": "Acolher o Terror",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/acolher-o-terror.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/acolher-o-terror.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

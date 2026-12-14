@@ -2,7 +2,7 @@
   "name": "A Primeira Adaga",
   "type": "generalEquipment",
   "_id": "iSDeEg655LCc7KAx",
-  "img": "systems/ordemparanormal/media/icons/equipments/paranormal/escuta-de-pulsos-paranormais.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/paranormal/escuta-de-pulsos-paranormais.svg",
   "system": {
     "using": {
       "state": true,

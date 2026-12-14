@@ -2,7 +2,7 @@
   "folder": "FzdhLviTEbC02Uyi",
   "name": "NEX 10% - Inventário Otimizado",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/T%C3%A9cnico/Invent%C3%A1rio%20Otimizado.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/T%C3%A9cnico/Invent%C3%A1rio%20Otimizado.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

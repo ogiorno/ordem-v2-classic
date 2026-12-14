@@ -1,7 +1,7 @@
 {
   "name": "Arco",
   "type": "armament",
-  "img": "systems/ordemparanormal/media/icons/armament/arco.svg",
+  "img": "systems/ordem-v2-classic/media/icons/armament/arco.svg",
   "system": {
     "description": "<p>Um arco e flecha comum, pr&oacute;prio para tiro ao alvo.</p>",
     "weight": 2,

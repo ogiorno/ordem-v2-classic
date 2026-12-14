@@ -1,7 +1,7 @@
 {
   "name": "Especialista Diletante",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/specialist/especialista-diletante.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/specialist/especialista-diletante.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

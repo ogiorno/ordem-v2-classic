@@ -20,16 +20,6 @@
 
 ---
 
-## About
-
-This is a fork of [ordemparanormal_fvtt](https://github.com/SouOWendel/ordemparanormal_fvtt) by Wendel Henrique (Mark57449). It keeps the original sheets and rules and adds what a table usually does by hand: an attack dialog, death and injury, level-up, trained skills, affinity, a ritual grimoire, curses, playable threats and animations.
-
-The core idea is **the sheet does the math and the GM decides**. The system applies bonuses, costs and conditions on its own, but flags anything that depends on a choice or on interpretation instead of resolving it silently.
-
-> **Free and non-commercial.** Ordem Paranormal belongs to Rafael Lange (Cellbit) and Jambô Editora; this project is not affiliated with them and **does not replace the books**. See the [legal notice](#legal-notice).
->
-> The system interface and compendiums are in **Portuguese (Brazil)**, with English translations available in the language settings.
-
 ## Installation
 
 1. In Foundry, open **Game Systems → Install System**.
@@ -39,14 +29,15 @@ The core idea is **the sheet does the math and the GM decides**. The system appl
    https://github.com/ogiorno/ordem-v2-classic/releases/latest/download/system.json
    ```
 
-3. Click **Install** and create a world using **Ordem Paranormal (v2 Classic)**.
+3. Click **Install**. If prompted, install the **Bar Brawl** dependency.
+4. Under **Game Worlds**, create a world and choose **Ordem Paranormal (v2 Classic)** as its game system.
 
 **Manual install:** download `system.zip` from the [latest release](https://github.com/ogiorno/ordem-v2-classic/releases/latest) and extract it to `Data/systems/ordem-v2-classic`.
 
 | Requirement | Details |
 | --- | --- |
-| Foundry VTT | v14 or newer. Tested on 14.369. |
-| Required module | **Brawl Bar** (`barbrawl`), for the third token bar (HP, SAN and PE). |
+| Foundry VTT | v14 or newer. Tested on 14.371. |
+| Required module | **Bar Brawl** (`barbrawl`), for the third token bar (HP, SAN and PE). |
 | Optional | **Automated Animations** + **JB2A_DnD5e** (ritual animations). |
 
 > **Own `id`.** This fork uses the `id` `ordem-v2-classic`, different from Wendel's system (`ordem_v2_classic`). Both can be installed side by side; installing one does not replace the other.
@@ -70,7 +61,17 @@ Worlds store the system `id`, so a world created with `ordem_v2_classic` must be
 
 4. Start the world. Each user's browser preferences (for example, Grimoire window settings) go back to defaults.
 
-The script only swaps the `id` in the world's data and its compendiums; it deletes nothing.
+The script updates the `id` in world data and compendiums and replaces old image paths when a matching file exists in this system; it deletes nothing.
+
+## About
+
+This is a fork of [ordemparanormal_fvtt](https://github.com/SouOWendel/ordemparanormal_fvtt) by Wendel Henrique (Mark57449). It keeps the original sheets and rules and adds what a table usually does by hand: an attack dialog, death and injury, level-up, trained skills, affinity, a ritual grimoire, curses, playable threats and animations.
+
+The core idea is **the sheet does the math and the GM decides**. The system applies bonuses, costs and conditions on its own, but flags anything that depends on a choice or on interpretation instead of resolving it silently.
+
+> **Free and non-commercial.** Ordem Paranormal belongs to Rafael Lange (Cellbit) and Jambô Editora; this project is not affiliated with them and **does not replace the books**. See the [legal notice](#legal-notice).
+>
+> The system interface and compendiums are in **Portuguese (Brazil)**, with English translations available in the language settings.
 
 ## What this fork adds
 
@@ -121,7 +122,7 @@ The script only swaps the `id` in the world's data and its compendiums; it delet
 
 ## For the GM: first steps
 
-1. Create the world and enable the **Brawl Bar** module.
+1. Create the world and enable the **Bar Brawl** module.
 2. Under **Game Settings → Configure Settings → Ordem Paranormal**, set *Effects check at turn start* to your table's style.
 3. Each player creates their agent. Origin and class ask for their choices on the spot, and the skills ledger follows along.
 4. To enable ritual animations, install **Automated Animations** and **JB2A_DnD5e**.

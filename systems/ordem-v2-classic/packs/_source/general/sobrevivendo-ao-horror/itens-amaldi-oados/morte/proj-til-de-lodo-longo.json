@@ -2,7 +2,7 @@
   "name": "Projétil de Lodo, longo",
   "type": "generalEquipment",
   "_id": "Iw0rQhbrFh9KMD83",
-  "img": "systems/ordemparanormal/media/icons/equipments/ammunition/balas-longas.svg",
+  "img": "systems/ordem-v2-classic/media/icons/equipments/ammunition/balas-longas.svg",
   "system": {
     "using": {
       "state": true,

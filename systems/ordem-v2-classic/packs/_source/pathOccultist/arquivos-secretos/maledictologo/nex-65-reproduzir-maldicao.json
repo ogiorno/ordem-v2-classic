@@ -3,7 +3,7 @@
   "name": "NEX 65% - Reproduzir Maldição",
   "type": "ability",
   "_id": "I7MKH3M4ST38ocMM",
-  "img": "systems/ordemparanormal/media/icons/paths/maledictologo.webp",
+  "img": "systems/ordem-v2-classic/media/icons/paths/maledictologo.webp",
   "system": {
     "id": 0,
     "abilityType": "path",

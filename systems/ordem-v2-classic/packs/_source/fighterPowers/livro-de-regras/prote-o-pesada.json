@@ -1,7 +1,7 @@
 {
   "name": "Proteção Pesada",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Prote%C3%A7%C3%A3o%20Pesada.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Prote%C3%A7%C3%A3o%20Pesada.svg",
   "system": {
     "id": 0,
     "abilityType": "class",

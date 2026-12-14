@@ -2,7 +2,7 @@
   "folder": "Ya1CUMabmZD5MjOX",
   "name": "NEX 40% - Ataque Extra",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Ataque%20Extra.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/fighter/Opera%C3%A7%C3%B5es%20Especiais/Ataque%20Extra.svg",
   "system": {
     "id": 0,
     "abilityType": "path",

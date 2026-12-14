@@ -1,7 +1,7 @@
 {
   "name": "Identificação Paranormal",
   "type": "ability",
-  "img": "systems/ordemparanormal/media/icons/abilities/class/occultist/Identifica%C3%A7%C3%A3o%20Paranormal.svg",
+  "img": "systems/ordem-v2-classic/media/icons/abilities/class/occultist/Identifica%C3%A7%C3%A3o%20Paranormal.svg",
   "system": {
     "id": 0,
     "abilityType": "class",
